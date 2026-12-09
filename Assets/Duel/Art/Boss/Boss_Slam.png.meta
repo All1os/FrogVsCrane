@@ -1,0 +1,3268 @@
+fileFormatVersion: 2
+guid: 34245752d2f34482c9fe77dcacd93556
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Boss_Slam_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3840
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65eccbd805034d700800000000000000
+      internalID: 564128975861632598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_001
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 3840
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 916b018b2e3266b50800000000000000
+      internalID: 6585990961733613081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_002
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 3840
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 410d66e4c7999d030800000000000000
+      internalID: 3520013342937108500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_003
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 3840
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b6717f48a684a5f0800000000000000
+      internalID: -746323580791195978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_004
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 3840
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbb407f1c6605fb50800000000000000
+      internalID: 6626209488199240635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_005
+      rect:
+        serializedVersion: 2
+        x: 2060
+        y: 3840
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03c3cfd1d3b14e1a0800000000000000
+      internalID: -6781265189603099600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_006
+      rect:
+        serializedVersion: 2
+        x: 2472
+        y: 3840
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3018771b11df19da0800000000000000
+      internalID: -5939688181091303165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_007
+      rect:
+        serializedVersion: 2
+        x: 2884
+        y: 3840
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7992a54e520aae4b0800000000000000
+      internalID: -5410335917726881385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_008
+      rect:
+        serializedVersion: 2
+        x: 3296
+        y: 3840
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d43031e3a19a7dc80800000000000000
+      internalID: -8297977858231172275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_009
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3584
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d139fabe32e74a50800000000000000
+      internalID: 6505416945812713939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_010
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 3584
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49c7b7d9384350140800000000000000
+      internalID: 4685208727236344980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_011
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 3584
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 616ef0775cda47920800000000000000
+      internalID: 2987203516471174678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_012
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 3584
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 609b8063a89f605b0800000000000000
+      internalID: -5402356330976986874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_013
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 3584
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 691d07d6831cfd060800000000000000
+      internalID: 6980510395545997718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_014
+      rect:
+        serializedVersion: 2
+        x: 2060
+        y: 3584
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e65ae1c330a38e10800000000000000
+      internalID: 2198777187244070630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_015
+      rect:
+        serializedVersion: 2
+        x: 2472
+        y: 3584
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05b3da9aa7029c320800000000000000
+      internalID: 2578627972851120976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_016
+      rect:
+        serializedVersion: 2
+        x: 2884
+        y: 3584
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa9288c6f3840f140800000000000000
+      internalID: 4751377044116875695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_017
+      rect:
+        serializedVersion: 2
+        x: 3296
+        y: 3584
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1755eba4f2ad34970800000000000000
+      internalID: 8738067598681199985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3328
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d6d3b0ac8c5c9770800000000000000
+      internalID: 8618865545941604049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_019
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 3328
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15a84b9c1217641b0800000000000000
+      internalID: -5672722290694649263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_020
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 3328
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6477fef67e2e6ba0800000000000000
+      internalID: -6093882157167053714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_021
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 3328
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf824c53d69f44b20800000000000000
+      internalID: 3117891089496025339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_022
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 3328
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba6634861ef7aa1d0800000000000000
+      internalID: -3338715567648184661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_023
+      rect:
+        serializedVersion: 2
+        x: 2060
+        y: 3328
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68135a87124ce2390800000000000000
+      internalID: -7841114253168397946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_024
+      rect:
+        serializedVersion: 2
+        x: 2472
+        y: 3328
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 156ba48bd2fb683c0800000000000000
+      internalID: -4357585386348038575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_025
+      rect:
+        serializedVersion: 2
+        x: 2884
+        y: 3328
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acda30c7489c18e30800000000000000
+      internalID: 4504102673200688586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_026
+      rect:
+        serializedVersion: 2
+        x: 3296
+        y: 3328
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc824cef173f9f670800000000000000
+      internalID: 8573151036607572175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_027
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3072
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17bb6ff02c1b63c00800000000000000
+      internalID: 880086224247110513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_028
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 3072
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b64e313a5270c5e40800000000000000
+      internalID: 5646395891046933611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_029
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 3072
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b232510249333e150800000000000000
+      internalID: 5900616648071914283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_030
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 3072
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59319844ad6441860800000000000000
+      internalID: 7499697182745367445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_031
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 3072
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 371374cc3196748f0800000000000000
+      internalID: -556360495204454029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_032
+      rect:
+        serializedVersion: 2
+        x: 2060
+        y: 3072
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8846221a664ffa730800000000000000
+      internalID: 4012694514637628552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_033
+      rect:
+        serializedVersion: 2
+        x: 2472
+        y: 3072
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aae9166458dc4fe0800000000000000
+      internalID: -1203349143412938073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_034
+      rect:
+        serializedVersion: 2
+        x: 2884
+        y: 3072
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6928b99c02629afa0800000000000000
+      internalID: -5789053923744841066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_035
+      rect:
+        serializedVersion: 2
+        x: 3296
+        y: 3072
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 356d86f29d38a0560800000000000000
+      internalID: 7280776716424369747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_036
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2816
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20564723717f92250800000000000000
+      internalID: 5920534864158024962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_037
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 2816
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c765494c912598d0800000000000000
+      internalID: -2840327034859329597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_038
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 2816
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3fde12eff8592d50800000000000000
+      internalID: 6712994575606013756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_039
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 2816
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c614419434b299bb0800000000000000
+      internalID: -4928860749191429780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_040
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 2816
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e98ffcc2bdcb5e60800000000000000
+      internalID: 7952175734879914466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_041
+      rect:
+        serializedVersion: 2
+        x: 2060
+        y: 2816
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1c224993c96b6f70800000000000000
+      internalID: 9181548554135677978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_042
+      rect:
+        serializedVersion: 2
+        x: 2472
+        y: 2816
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e9ba69040a48eb50800000000000000
+      internalID: 6622624633246628322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_043
+      rect:
+        serializedVersion: 2
+        x: 2884
+        y: 2816
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 923d51985a7299780800000000000000
+      internalID: -8675859615229553879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_044
+      rect:
+        serializedVersion: 2
+        x: 3296
+        y: 2816
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f17d5b25cd69cf90800000000000000
+      internalID: -6932889457756638729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_045
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2560
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbb01f1c770706060800000000000000
+      internalID: 6944674285062523837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_046
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 2560
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d4c3fab08b409990800000000000000
+      internalID: -7381316772995808047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_047
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 2560
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2b33ef8f2d3e8d00800000000000000
+      internalID: 976785443672767279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_048
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 2560
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba6d46f5aa6e76eb0800000000000000
+      internalID: -4726555664482773333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_049
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 2560
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79ba35f44fbb3c3e0800000000000000
+      internalID: -2034575948664034409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_050
+      rect:
+        serializedVersion: 2
+        x: 2060
+        y: 2560
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4efde41c0f8f8a90800000000000000
+      internalID: -7309466388145504693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_051
+      rect:
+        serializedVersion: 2
+        x: 2472
+        y: 2560
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 115c4aaa697a3b760800000000000000
+      internalID: 7472500472287642897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_052
+      rect:
+        serializedVersion: 2
+        x: 2884
+        y: 2560
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f73282e46edf1e1e0800000000000000
+      internalID: -2170174379820309633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_053
+      rect:
+        serializedVersion: 2
+        x: 3296
+        y: 2560
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ddaf089459a27f70800000000000000
+      internalID: 9183588770955374039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_054
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2304
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30b2a7ecd09da5dc0800000000000000
+      internalID: -3649365894708450557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_055
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 2304
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1c63488256ca8150800000000000000
+      internalID: 5875726721633971230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_056
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 2304
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c13f66dd4c7ce7650800000000000000
+      internalID: 6232638582669374236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_057
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 2304
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b5cc88ca652bb100800000000000000
+      internalID: 124734555244250553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_058
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 2304
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4b84b5667b2ba510800000000000000
+      internalID: 1561389483326475082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_059
+      rect:
+        serializedVersion: 2
+        x: 2060
+        y: 2304
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a54410310fe046840800000000000000
+      internalID: 5216310692675667034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_060
+      rect:
+        serializedVersion: 2
+        x: 2472
+        y: 2304
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42232528cfc5fe0a0800000000000000
+      internalID: -6850154268619296220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_061
+      rect:
+        serializedVersion: 2
+        x: 2884
+        y: 2304
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea4543d7a9201cc40800000000000000
+      internalID: 5530704679936480430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_062
+      rect:
+        serializedVersion: 2
+        x: 3296
+        y: 2304
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f16a8ed213d638310800000000000000
+      internalID: 1406087566660773407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_063
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2048
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3dadef957e73eb90800000000000000
+      internalID: -7213783134457975491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_064
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 2048
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10159c69d56de40f0800000000000000
+      internalID: -1130730758973337343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_065
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 2048
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbd31928d82648310800000000000000
+      internalID: 1406357343566904763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_066
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 2048
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45aa376044223c9f0800000000000000
+      internalID: -449477862245553580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_067
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 2048
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4928268ff52d16cd0800000000000000
+      internalID: -2566539002993540460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_068
+      rect:
+        serializedVersion: 2
+        x: 2060
+        y: 2048
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5410ca7e5b09a050800000000000000
+      internalID: 5812189294512575581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_069
+      rect:
+        serializedVersion: 2
+        x: 2472
+        y: 2048
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 110ef67d177c09cb0800000000000000
+      internalID: -4859164706173100015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_070
+      rect:
+        serializedVersion: 2
+        x: 2884
+        y: 2048
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c696c7de4149ab0d0800000000000000
+      internalID: -3406247350547748500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_071
+      rect:
+        serializedVersion: 2
+        x: 3296
+        y: 2048
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4255063a878faf100800000000000000
+      internalID: 142699535236355364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_072
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1792
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e284a47435d60950800000000000000
+      internalID: 6415049140507804393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_073
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 1792
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdb786bf56aed84f0800000000000000
+      internalID: -824745433008407588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_074
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 1792
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bd738093a9bfe2c0800000000000000
+      internalID: -4400094198762340936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_075
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 1792
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8101da7465d8d030800000000000000
+      internalID: 3519797736324006287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_076
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 1792
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef0ed3f1fe451e480800000000000000
+      internalID: -8871716404945100546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_077
+      rect:
+        serializedVersion: 2
+        x: 2060
+        y: 1792
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ca6a524515f6d690800000000000000
+      internalID: -7577599851347940663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_078
+      rect:
+        serializedVersion: 2
+        x: 2472
+        y: 1792
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e15ad6e3b08c4b040800000000000000
+      internalID: 4662571464852874526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_079
+      rect:
+        serializedVersion: 2
+        x: 2884
+        y: 1792
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 169d8f0d1dc570380800000000000000
+      internalID: -9005126873680127647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_080
+      rect:
+        serializedVersion: 2
+        x: 3296
+        y: 1792
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae15af3e25240d210800000000000000
+      internalID: 1355656411618103786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_081
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b994fd0ae0b7d89b0800000000000000
+      internalID: -5076265902217934437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_082
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 1536
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d7b9cad6fe8e72f0800000000000000
+      internalID: -973183278581696555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_083
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 1536
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b337174544db05e80800000000000000
+      internalID: -8191839621014785221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_084
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 1536
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a991d368158c36140800000000000000
+      internalID: 4711829887629728154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_085
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 1536
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9d0c0a223cc6bc80800000000000000
+      internalID: -8307227946812437092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_086
+      rect:
+        serializedVersion: 2
+        x: 2060
+        y: 1536
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 158c7b70f04183cf0800000000000000
+      internalID: -272445722669365167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_087
+      rect:
+        serializedVersion: 2
+        x: 2472
+        y: 1536
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e6a14f0e9dff4d50800000000000000
+      internalID: 6723871623990060772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_088
+      rect:
+        serializedVersion: 2
+        x: 2884
+        y: 1536
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06a5885a56c393b50800000000000000
+      internalID: 6573351538390489696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_089
+      rect:
+        serializedVersion: 2
+        x: 3296
+        y: 1536
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b76a5d0c3685e69a0800000000000000
+      internalID: -6237951248401324421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_090
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1280
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 045dc78e1074cff80800000000000000
+      internalID: -8071498358633736896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_091
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 1280
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d59bc39bbfc25b250800000000000000
+      internalID: 5959719141550897501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_092
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 1280
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96fad9eaca46799f0800000000000000
+      internalID: -461789743955464343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_093
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 1280
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7326949c01b7ef1b0800000000000000
+      internalID: -5620919972885077449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_094
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 1280
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c29e75f011a63760800000000000000
+      internalID: 7437308928859214531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_095
+      rect:
+        serializedVersion: 2
+        x: 2060
+        y: 1280
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9ad58b603fc68a40800000000000000
+      internalID: 5370207412555209375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_096
+      rect:
+        serializedVersion: 2
+        x: 2472
+        y: 1280
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75c225da9cc964d20800000000000000
+      internalID: 3262467370086706263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_097
+      rect:
+        serializedVersion: 2
+        x: 2884
+        y: 1280
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9959e2e0f53cfb10800000000000000
+      internalID: 2016546041870506399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_098
+      rect:
+        serializedVersion: 2
+        x: 3296
+        y: 1280
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: accb5f145a4810df0800000000000000
+      internalID: -215745461825979190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_099
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b66d3bffb92afd40800000000000000
+      internalID: 5618849389628712630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_100
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 1024
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8399280cb5ed18d0800000000000000
+      internalID: -2873888391438953585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_101
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 1024
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08cfeab4859e19420800000000000000
+      internalID: 2635143822424603776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_102
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 1024
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28437377df2706310800000000000000
+      internalID: 1396242317437252738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_103
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 1024
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c5819255b3ee1a10800000000000000
+      internalID: 1882192062201300425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_104
+      rect:
+        serializedVersion: 2
+        x: 2060
+        y: 1024
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57997a4ebb4adda70800000000000000
+      internalID: 8853413569382291829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_105
+      rect:
+        serializedVersion: 2
+        x: 2472
+        y: 1024
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3da62906248d6e6e0800000000000000
+      internalID: -1808520420743025965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_106
+      rect:
+        serializedVersion: 2
+        x: 2884
+        y: 1024
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 695a9d42335c1f540800000000000000
+      internalID: 5040026281456543126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_107
+      rect:
+        serializedVersion: 2
+        x: 3296
+        y: 1024
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dc73f18e90c79be0800000000000000
+      internalID: -1470494966295593773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_108
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44796d3bbef317310800000000000000
+      internalID: 1400971240655984452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_109
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 768
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 009017ffe237a3860800000000000000
+      internalID: 7510441974285011200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_110
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 768
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 062caa301870ef3d0800000000000000
+      internalID: -3171088836928552352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_111
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 768
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7099338e8f163b630800000000000000
+      internalID: 3941601820554795271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_112
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 768
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1da7bc9c546d79100800000000000000
+      internalID: 114795910747880145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_113
+      rect:
+        serializedVersion: 2
+        x: 2060
+        y: 768
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40070f42accb2eb00800000000000000
+      internalID: 856454455542968324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_114
+      rect:
+        serializedVersion: 2
+        x: 2472
+        y: 768
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4943af300dbba5b0800000000000000
+      internalID: -5355979523061757617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_115
+      rect:
+        serializedVersion: 2
+        x: 2884
+        y: 768
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b36ed8dd40f2b7400800000000000000
+      internalID: 322903496230561339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_116
+      rect:
+        serializedVersion: 2
+        x: 3296
+        y: 768
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce3a119f958d9cbe0800000000000000
+      internalID: -1456395123535272980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_117
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2c61dd1984d3e4e0800000000000000
+      internalID: -1953484127972791250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_118
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 512
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d10ab156196cc100800000000000000
+      internalID: 129594033868243415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_119
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 512
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 893d831c962057540800000000000000
+      internalID: 5004909214128722840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_120
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 512
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aef86c23f9bbbe50800000000000000
+      internalID: 6826254114283388577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_121
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 512
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5d6ef1bdf75fbe60800000000000000
+      internalID: 7980193811848392028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_122
+      rect:
+        serializedVersion: 2
+        x: 2060
+        y: 512
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7699f83eff177ea0800000000000000
+      internalID: -5875192012143487362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_123
+      rect:
+        serializedVersion: 2
+        x: 2472
+        y: 512
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a6f3c5722a98f0d0800000000000000
+      internalID: -3388789246800955743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_124
+      rect:
+        serializedVersion: 2
+        x: 2884
+        y: 512
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bc4bd6b6a5501f20800000000000000
+      internalID: 3391304693930740912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_125
+      rect:
+        serializedVersion: 2
+        x: 3296
+        y: 512
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 349e8af85fe50e490800000000000000
+      internalID: -7719065352542820029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_126
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44f5c89f2ff695bc0800000000000000
+      internalID: -3793878121723437244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_127
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 256
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1cc5f054064750f0800000000000000
+      internalID: -1128356197280920550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_128
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 256
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77c54f8d11da489f0800000000000000
+      internalID: -467058169173746569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_129
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 256
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 163c3709d4ec2d4e0800000000000000
+      internalID: -1958276055421435039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_130
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 256
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cb5a94360fc9df10800000000000000
+      internalID: 2295093110681263045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_131
+      rect:
+        serializedVersion: 2
+        x: 2060
+        y: 256
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c1ecb82912f85970800000000000000
+      internalID: 8744004866411389382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_132
+      rect:
+        serializedVersion: 2
+        x: 2472
+        y: 256
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ace70470a73a380a0800000000000000
+      internalID: -6880476061188981046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_133
+      rect:
+        serializedVersion: 2
+        x: 2884
+        y: 256
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06f9129e38eb1fd60800000000000000
+      internalID: 7922322693282701152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_134
+      rect:
+        serializedVersion: 2
+        x: 3296
+        y: 256
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fae621944e9ebe5b0800000000000000
+      internalID: -5337915766629830993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_135
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52dc5152fa5fa7fb0800000000000000
+      internalID: -4649133532716348123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Slam_136
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 0
+        width: 412
+        height: 256
+      alignment: 9
+      pivot: {x: 0.49515, y: 0.32812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 130ffd91a26e0b360800000000000000
+      internalID: 7183494474153062449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Boss_Slam_000: 564128975861632598
+      Boss_Slam_001: 6585990961733613081
+      Boss_Slam_002: 3520013342937108500
+      Boss_Slam_003: -746323580791195978
+      Boss_Slam_004: 6626209488199240635
+      Boss_Slam_005: -6781265189603099600
+      Boss_Slam_006: -5939688181091303165
+      Boss_Slam_007: -5410335917726881385
+      Boss_Slam_008: -8297977858231172275
+      Boss_Slam_009: 6505416945812713939
+      Boss_Slam_010: 4685208727236344980
+      Boss_Slam_011: 2987203516471174678
+      Boss_Slam_012: -5402356330976986874
+      Boss_Slam_013: 6980510395545997718
+      Boss_Slam_014: 2198777187244070630
+      Boss_Slam_015: 2578627972851120976
+      Boss_Slam_016: 4751377044116875695
+      Boss_Slam_017: 8738067598681199985
+      Boss_Slam_018: 8618865545941604049
+      Boss_Slam_019: -5672722290694649263
+      Boss_Slam_020: -6093882157167053714
+      Boss_Slam_021: 3117891089496025339
+      Boss_Slam_022: -3338715567648184661
+      Boss_Slam_023: -7841114253168397946
+      Boss_Slam_024: -4357585386348038575
+      Boss_Slam_025: 4504102673200688586
+      Boss_Slam_026: 8573151036607572175
+      Boss_Slam_027: 880086224247110513
+      Boss_Slam_028: 5646395891046933611
+      Boss_Slam_029: 5900616648071914283
+      Boss_Slam_030: 7499697182745367445
+      Boss_Slam_031: -556360495204454029
+      Boss_Slam_032: 4012694514637628552
+      Boss_Slam_033: -1203349143412938073
+      Boss_Slam_034: -5789053923744841066
+      Boss_Slam_035: 7280776716424369747
+      Boss_Slam_036: 5920534864158024962
+      Boss_Slam_037: -2840327034859329597
+      Boss_Slam_038: 6712994575606013756
+      Boss_Slam_039: -4928860749191429780
+      Boss_Slam_040: 7952175734879914466
+      Boss_Slam_041: 9181548554135677978
+      Boss_Slam_042: 6622624633246628322
+      Boss_Slam_043: -8675859615229553879
+      Boss_Slam_044: -6932889457756638729
+      Boss_Slam_045: 6944674285062523837
+      Boss_Slam_046: -7381316772995808047
+      Boss_Slam_047: 976785443672767279
+      Boss_Slam_048: -4726555664482773333
+      Boss_Slam_049: -2034575948664034409
+      Boss_Slam_050: -7309466388145504693
+      Boss_Slam_051: 7472500472287642897
+      Boss_Slam_052: -2170174379820309633
+      Boss_Slam_053: 9183588770955374039
+      Boss_Slam_054: -3649365894708450557
+      Boss_Slam_055: 5875726721633971230
+      Boss_Slam_056: 6232638582669374236
+      Boss_Slam_057: 124734555244250553
+      Boss_Slam_058: 1561389483326475082
+      Boss_Slam_059: 5216310692675667034
+      Boss_Slam_060: -6850154268619296220
+      Boss_Slam_061: 5530704679936480430
+      Boss_Slam_062: 1406087566660773407
+      Boss_Slam_063: -7213783134457975491
+      Boss_Slam_064: -1130730758973337343
+      Boss_Slam_065: 1406357343566904763
+      Boss_Slam_066: -449477862245553580
+      Boss_Slam_067: -2566539002993540460
+      Boss_Slam_068: 5812189294512575581
+      Boss_Slam_069: -4859164706173100015
+      Boss_Slam_070: -3406247350547748500
+      Boss_Slam_071: 142699535236355364
+      Boss_Slam_072: 6415049140507804393
+      Boss_Slam_073: -824745433008407588
+      Boss_Slam_074: -4400094198762340936
+      Boss_Slam_075: 3519797736324006287
+      Boss_Slam_076: -8871716404945100546
+      Boss_Slam_077: -7577599851347940663
+      Boss_Slam_078: 4662571464852874526
+      Boss_Slam_079: -9005126873680127647
+      Boss_Slam_080: 1355656411618103786
+      Boss_Slam_081: -5076265902217934437
+      Boss_Slam_082: -973183278581696555
+      Boss_Slam_083: -8191839621014785221
+      Boss_Slam_084: 4711829887629728154
+      Boss_Slam_085: -8307227946812437092
+      Boss_Slam_086: -272445722669365167
+      Boss_Slam_087: 6723871623990060772
+      Boss_Slam_088: 6573351538390489696
+      Boss_Slam_089: -6237951248401324421
+      Boss_Slam_090: -8071498358633736896
+      Boss_Slam_091: 5959719141550897501
+      Boss_Slam_092: -461789743955464343
+      Boss_Slam_093: -5620919972885077449
+      Boss_Slam_094: 7437308928859214531
+      Boss_Slam_095: 5370207412555209375
+      Boss_Slam_096: 3262467370086706263
+      Boss_Slam_097: 2016546041870506399
+      Boss_Slam_098: -215745461825979190
+      Boss_Slam_099: 5618849389628712630
+      Boss_Slam_100: -2873888391438953585
+      Boss_Slam_101: 2635143822424603776
+      Boss_Slam_102: 1396242317437252738
+      Boss_Slam_103: 1882192062201300425
+      Boss_Slam_104: 8853413569382291829
+      Boss_Slam_105: -1808520420743025965
+      Boss_Slam_106: 5040026281456543126
+      Boss_Slam_107: -1470494966295593773
+      Boss_Slam_108: 1400971240655984452
+      Boss_Slam_109: 7510441974285011200
+      Boss_Slam_110: -3171088836928552352
+      Boss_Slam_111: 3941601820554795271
+      Boss_Slam_112: 114795910747880145
+      Boss_Slam_113: 856454455542968324
+      Boss_Slam_114: -5355979523061757617
+      Boss_Slam_115: 322903496230561339
+      Boss_Slam_116: -1456395123535272980
+      Boss_Slam_117: -1953484127972791250
+      Boss_Slam_118: 129594033868243415
+      Boss_Slam_119: 5004909214128722840
+      Boss_Slam_120: 6826254114283388577
+      Boss_Slam_121: 7980193811848392028
+      Boss_Slam_122: -5875192012143487362
+      Boss_Slam_123: -3388789246800955743
+      Boss_Slam_124: 3391304693930740912
+      Boss_Slam_125: -7719065352542820029
+      Boss_Slam_126: -3793878121723437244
+      Boss_Slam_127: -1128356197280920550
+      Boss_Slam_128: -467058169173746569
+      Boss_Slam_129: -1958276055421435039
+      Boss_Slam_130: 2295093110681263045
+      Boss_Slam_131: 8744004866411389382
+      Boss_Slam_132: -6880476061188981046
+      Boss_Slam_133: 7922322693282701152
+      Boss_Slam_134: -5337915766629830993
+      Boss_Slam_135: -4649133532716348123
+      Boss_Slam_136: 7183494474153062449
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

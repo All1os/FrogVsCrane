@@ -1,0 +1,3567 @@
+fileFormatVersion: 2
+guid: 41ba7b218041f4e3ba71a8ba3851320c
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Player_Attack_Dash_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 456
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff9cd10d9aa99bf20800000000000000
+      internalID: 3438949844605848063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_001
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 456
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56037f336a91236f0800000000000000
+      internalID: -706473989916643227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_002
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 456
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83cdddb863bb54780800000000000000
+      internalID: -8699341262247044040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_003
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 456
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8af31889d5deee090800000000000000
+      internalID: -8003198501544443992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_004
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 456
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b35caca1288e52390800000000000000
+      internalID: -7843607530502961861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_005
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 456
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a7dcc6a67f39dce0800000000000000
+      internalID: -1380002031975213150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_006
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 456
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e0bd9b3dc82f82a0800000000000000
+      internalID: -6733118055962005280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_007
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 456
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5ee8246b8c2320f0800000000000000
+      internalID: -1143020903229493669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_008
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 456
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecd4e5aa31c73a8a0800000000000000
+      internalID: -6295051430229291570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_009
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 456
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 449b8849b9c7cc500800000000000000
+      internalID: 417845873092376900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_010
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 456
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88d4e594a8d953960800000000000000
+      internalID: 7581138765010062728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_011
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 456
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a666b2d912a31f90800000000000000
+      internalID: -6984060365328456024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 418
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85f9b638448e67d40800000000000000
+      internalID: 5581904169132597080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_013
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 418
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a3075b788d4b1400800000000000000
+      internalID: 295915449103090599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_014
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 418
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f2ff66f84c246c00800000000000000
+      internalID: 892887318010000114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_015
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 418
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a8e383abcf291f40800000000000000
+      internalID: 5699639355082270889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_016
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 418
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39243c8f8550080f0800000000000000
+      internalID: -1116886827899075949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_017
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 418
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9c6cc87d121ca660800000000000000
+      internalID: 7398308205652896926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_018
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 418
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acd986d7d188e1310800000000000000
+      internalID: 1377688196261387722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_019
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 418
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c358d0eef3b4d91e0800000000000000
+      internalID: -2189511105883306692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_020
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 418
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c072938f6a776350800000000000000
+      internalID: 6009906847116587209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_021
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 418
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79a4757df71a81f10800000000000000
+      internalID: 2240718385062562455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_022
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 418
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16d0dc1dbfc743fa0800000000000000
+      internalID: -5821890997284696735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_023
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 418
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44121b600852b8820800000000000000
+      internalID: 2921470015078211908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 380
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5cb5a56d33dda900800000000000000
+      internalID: 697445777964121178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_025
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 380
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32216fdfc82cb6330800000000000000
+      internalID: 3705269029254337059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_026
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 380
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb2d0f05e5d9e57d0800000000000000
+      internalID: -2927729679333797185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_027
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 380
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35735d22d935473f0800000000000000
+      internalID: -904005690835257517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_028
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 380
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bba36b5be63b2b90800000000000000
+      internalID: -7265653189353690184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_029
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 380
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdd45219dd348a1c0800000000000000
+      internalID: -4492266009400095268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_030
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 380
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74d5ea344b1616450800000000000000
+      internalID: 6080248398784388423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_031
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 380
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e2ad3ee0cce7f870800000000000000
+      internalID: 8716695917173777121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_032
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 380
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eaf8ecfe26f5e7e0800000000000000
+      internalID: -1736711399609402651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_033
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 380
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c22f9120be018f70800000000000000
+      internalID: 9187640864453632704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_034
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 380
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b4ecc88f7187c260800000000000000
+      internalID: 7117800120838317241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_035
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 380
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c89e2de1dd348c680800000000000000
+      internalID: -8734656860301104756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_036
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 342
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57e0274f3e1771e90800000000000000
+      internalID: -7055045067379962251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_037
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 342
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5c10dd5df9b2afa0800000000000000
+      internalID: -5790861672993252260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_038
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 342
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78a9399b69f293280800000000000000
+      internalID: -9063160450701354361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_039
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 342
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f848dc2da85bbb10800000000000000
+      internalID: 1998288360473905399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_040
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 342
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28fddfd7cc30cb570800000000000000
+      internalID: 8483659974881173378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_041
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 342
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec2a88a10b2558290800000000000000
+      internalID: -7888808255956671794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_042
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 342
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aa9fcc15cc5ff9d0800000000000000
+      internalID: -2738368046756291931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_043
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 342
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a18afeac5e4038300800000000000000
+      internalID: 253051389061605402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_044
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 342
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd8bdc8c2813dbfc0800000000000000
+      internalID: -3477568899475719972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_045
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 342
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42290df56b69e2640800000000000000
+      internalID: 5057145141619364388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_046
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 342
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f429d872cfb9bbe70800000000000000
+      internalID: 9132064176721465935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_047
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 342
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 921a9497e923d84f0800000000000000
+      internalID: -824947500517842647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_048
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 304
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53bf18b6dbe1f93f0800000000000000
+      internalID: -891960402294736075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_049
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 304
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 354ac6ee5ae8fd740800000000000000
+      internalID: 5179014939820205139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_050
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 304
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5cc2a83dbe2ce2e0800000000000000
+      internalID: -2095248336400233381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_051
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 304
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07bbe214a3f9c0ac0800000000000000
+      internalID: -3887557305777079440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_052
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 304
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa5a988dcdf1c5400800000000000000
+      internalID: 314161107395257770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_053
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 304
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c5e1631d42eea490800000000000000
+      internalID: -7732994689483020858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_054
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 304
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69543293e4ce2c7f0800000000000000
+      internalID: -593652380149267050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_055
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 304
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02694b447db590a30800000000000000
+      internalID: 4181974709118998048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_056
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 304
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2af1fba62abba5450800000000000000
+      internalID: 6078376953339912098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_057
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 304
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae198f077dbb4fc50800000000000000
+      internalID: 6698185079794471402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_058
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 304
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fd877c1a6d29fdc0800000000000000
+      internalID: -3604800092965990921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_059
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 304
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7ef1f7ecbd2ae0f0800000000000000
+      internalID: -1087006070688055684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_060
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 266
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 342a40f76f86ee550800000000000000
+      internalID: 6192001945583264323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_061
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 266
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c4e3c6b6278bdf60800000000000000
+      internalID: 8060184558454432962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_062
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 266
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d88a260bf9f0d4a0800000000000000
+      internalID: -6570476999797995312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_063
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 266
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04f5d1e165d168850800000000000000
+      internalID: 6378818177926520640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_064
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 266
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac6d2f716a16e7060800000000000000
+      internalID: 6953102240700880586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_065
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 266
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d6473ac013b8b510800000000000000
+      internalID: 1565197755204716246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_066
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 266
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1c8a6f52b6c91560800000000000000
+      internalID: 7285072341655784479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_067
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 266
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de3f213a1728172d0800000000000000
+      internalID: -3282699228797537299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_068
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 266
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fe45bd435538d410800000000000000
+      internalID: 1502009107630345968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_069
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 266
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0ffe1f70f867b6e0800000000000000
+      internalID: -1821872142113898737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_070
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 266
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eab676e172d500c0800000000000000
+      internalID: -4610047256904156446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_071
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 266
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 988f14e840de242d0800000000000000
+      internalID: -3295811373459441527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_072
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 228
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c2dd844c03273540800000000000000
+      internalID: 4987493647932838598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_073
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 228
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 898d301bfe8b341e0800000000000000
+      internalID: -2214723252129638248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_074
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 228
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d65345612794fb410800000000000000
+      internalID: 1494994355660010861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_075
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 228
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72a459a59cd253f00800000000000000
+      internalID: 1095832427165993511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_076
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 228
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d3f63a4bdaffae00800000000000000
+      internalID: 1058340257205253077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_077
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 228
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 810f9d93bb7ecb1b0800000000000000
+      internalID: -5639377842059218920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_078
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 228
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1cbf80c8984d99c0800000000000000
+      internalID: -3918896279839589346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_079
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 228
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2000ec83a35a7000800000000000000
+      internalID: 34431909066965034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_080
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 228
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22d8a088cfca99780800000000000000
+      internalID: -8675713006538420958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_081
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 228
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b9a5b1994f7ba6b0800000000000000
+      internalID: -5283989783835203151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_082
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 228
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac8ce0c8a274d34a0800000000000000
+      internalID: -6612050429846042422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_083
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 228
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e6daaff10927baa0800000000000000
+      internalID: -6145398077962660127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_084
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 190
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 227c9ec2fc7aa28f0800000000000000
+      internalID: -564454295027988702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_085
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 190
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 850f755e28d9885b0800000000000000
+      internalID: -5365865770492891048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_086
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 190
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3facc782a5cfb1760800000000000000
+      internalID: 7429809474434288371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_087
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 190
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d99ae73f2637944b0800000000000000
+      internalID: -5455702604753491555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_088
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 190
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44a971d900f7fe5d0800000000000000
+      internalID: -3031064383584757180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_089
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 190
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9438442825dc42ed0800000000000000
+      internalID: -2439599343871425719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_090
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 190
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f72109ad0675ae90800000000000000
+      internalID: -7015071043517601802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_091
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 190
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef7da021b4e935cd0800000000000000
+      internalID: -2570536917035984898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_092
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 190
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1defc3ff7214c6af0800000000000000
+      internalID: -401874626701099311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_093
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 190
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df3d7c8d93949b340800000000000000
+      internalID: 4880012184031581181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_094
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 190
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09cdfa148286e4960800000000000000
+      internalID: 7588116944275889296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_095
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 190
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2aa99172012914f0800000000000000
+      internalID: -857617959657821649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_096
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 152
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d7840dea38c638a0800000000000000
+      internalID: -6325648471185127470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_097
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 152
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 419cbb3206f3e77f0800000000000000
+      internalID: -612982817126889196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_098
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 152
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f64ca38a22864070800000000000000
+      internalID: 8090296899727017713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_099
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 152
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2df9384589be2f460800000000000000
+      internalID: 7274135387642240978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_100
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 152
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3be8253c7a3dc3420800000000000000
+      internalID: 2611194601458011827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_101
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 152
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81cf7ec86dedc84a0800000000000000
+      internalID: -6589647141681497064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_102
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 152
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1055f0f37c0ec7ec0800000000000000
+      internalID: -3567729658423192319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_103
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 152
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bc7a64a731e75640800000000000000
+      internalID: 5068767534726675641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_104
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 152
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 417d7301f6b30c590800000000000000
+      internalID: -7656054018330339564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_105
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 152
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daf672ab8243a2670800000000000000
+      internalID: 8514675395023826861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_106
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 152
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7458a80352605d9b0800000000000000
+      internalID: -5056128249855572665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_107
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 152
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d18d4dd1cd0e6f330800000000000000
+      internalID: 3744427376203061277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_108
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 114
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa8ffe73c06426cd0800000000000000
+      internalID: -2566411819355735894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_109
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 114
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eee86dd528975f100800000000000000
+      internalID: 141152564159090414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_110
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 114
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85c41f55d2699fa00800000000000000
+      internalID: 790828331039804504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_111
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 114
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8990dffd18df90460800000000000000
+      internalID: 7208571412833700248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_112
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 114
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 504d952e6a8532b70800000000000000
+      internalID: 8873033164635362309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_113
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 114
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c669852ca69355530800000000000000
+      internalID: 3843040987720488556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_114
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 114
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12be6b09add7eea20800000000000000
+      internalID: 3093548371734358817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_115
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 114
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5adcc1f5a6617810800000000000000
+      internalID: 1761301792190945886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_116
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 114
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4c41272e5c18c0f0800000000000000
+      internalID: -1096595318555718579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_117
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 114
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d551a59dee666b70800000000000000
+      internalID: 8891916480986306005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_118
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 114
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25751ab808cd92780800000000000000
+      internalID: -8707185959887612078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_119
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 114
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b68576245ba28e570800000000000000
+      internalID: 8496087655025956971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_120
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 76
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5fc83e2112632370800000000000000
+      internalID: 8296582764476026717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_121
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 76
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf397311d55c6bb80800000000000000
+      internalID: -8379293053164743685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_122
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 76
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2662c8f338aabbf00800000000000000
+      internalID: 1133687211897398882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_123
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 76
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38ebd4c5a7ddf9200800000000000000
+      internalID: 189113226977197699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_124
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 76
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47cc8f77bbbc38ae0800000000000000
+      internalID: -1548169840853201804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_125
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 76
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a95514066545be770800000000000000
+      internalID: 8641093039999243674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_126
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 76
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e39680f4a206cca0800000000000000
+      internalID: -5997102946363993113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_127
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 76
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f685966a0f88bbbb0800000000000000
+      internalID: -4919187600806684561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_128
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 76
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9fcd5c6df97d3a20800000000000000
+      internalID: 3043723052524097437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_129
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 76
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b77c601663519750800000000000000
+      internalID: 6309916250750089144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_130
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 76
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f07d865751abcc430800000000000000
+      internalID: 3804620386548111119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_131
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 76
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28bf4efe47e6f0c70800000000000000
+      internalID: 8939485233873746818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_132
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 38
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20712cc7a74e3d2d0800000000000000
+      internalID: -3255006890928498942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_133
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 38
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa8ee588fee238530800000000000000
+      internalID: 3855977312279259311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_134
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 38
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3f06b55e67a0dda0800000000000000
+      internalID: -5922049417665966273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_135
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 38
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 252278199773e42c0800000000000000
+      internalID: -4445554786895977902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_136
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 38
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9060ba5cf10faf130800000000000000
+      internalID: 3601454871287105033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_137
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 38
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b44e90f30bf5e270800000000000000
+      internalID: 8279299484330902709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_138
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 38
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24cef2fd497d5c3e0800000000000000
+      internalID: -2033982622288319422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_139
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 38
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d3b4d134bf3a85d0800000000000000
+      internalID: -3059562953682144303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_140
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 38
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9116cb0fe095252e0800000000000000
+      internalID: -2138548952344272615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_141
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 38
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1cc8baeb181053a0800000000000000
+      internalID: -6678811739209282529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_142
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 38
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48c4ba2bb848a25f0800000000000000
+      internalID: -780665849862468476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_143
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 38
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c76f7f71c0705a590800000000000000
+      internalID: -7663711442377902468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_144
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ecd485401747aae0800000000000000
+      internalID: -1538182612512351005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_145
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 0
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7925ab47df15372d0800000000000000
+      internalID: -3282189554396015977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_146
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 0
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfa7122128af06a90800000000000000
+      internalID: -7322577557547549956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_147
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 0
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80517219ffd39f1d0800000000000000
+      internalID: -3316551482720447224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_148
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 0
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1319e2ea4885f2b40800000000000000
+      internalID: 5417646203631210801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Dash_149
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 0
+        width: 46
+        height: 38
+      alignment: 9
+      pivot: {x: 0.56522, y: 0.47368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e4df6982371f5d50800000000000000
+      internalID: 6728121874136421606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Player_Attack_Dash_000: 3438949844605848063
+      Player_Attack_Dash_001: -706473989916643227
+      Player_Attack_Dash_002: -8699341262247044040
+      Player_Attack_Dash_003: -8003198501544443992
+      Player_Attack_Dash_004: -7843607530502961861
+      Player_Attack_Dash_005: -1380002031975213150
+      Player_Attack_Dash_006: -6733118055962005280
+      Player_Attack_Dash_007: -1143020903229493669
+      Player_Attack_Dash_008: -6295051430229291570
+      Player_Attack_Dash_009: 417845873092376900
+      Player_Attack_Dash_010: 7581138765010062728
+      Player_Attack_Dash_011: -6984060365328456024
+      Player_Attack_Dash_012: 5581904169132597080
+      Player_Attack_Dash_013: 295915449103090599
+      Player_Attack_Dash_014: 892887318010000114
+      Player_Attack_Dash_015: 5699639355082270889
+      Player_Attack_Dash_016: -1116886827899075949
+      Player_Attack_Dash_017: 7398308205652896926
+      Player_Attack_Dash_018: 1377688196261387722
+      Player_Attack_Dash_019: -2189511105883306692
+      Player_Attack_Dash_020: 6009906847116587209
+      Player_Attack_Dash_021: 2240718385062562455
+      Player_Attack_Dash_022: -5821890997284696735
+      Player_Attack_Dash_023: 2921470015078211908
+      Player_Attack_Dash_024: 697445777964121178
+      Player_Attack_Dash_025: 3705269029254337059
+      Player_Attack_Dash_026: -2927729679333797185
+      Player_Attack_Dash_027: -904005690835257517
+      Player_Attack_Dash_028: -7265653189353690184
+      Player_Attack_Dash_029: -4492266009400095268
+      Player_Attack_Dash_030: 6080248398784388423
+      Player_Attack_Dash_031: 8716695917173777121
+      Player_Attack_Dash_032: -1736711399609402651
+      Player_Attack_Dash_033: 9187640864453632704
+      Player_Attack_Dash_034: 7117800120838317241
+      Player_Attack_Dash_035: -8734656860301104756
+      Player_Attack_Dash_036: -7055045067379962251
+      Player_Attack_Dash_037: -5790861672993252260
+      Player_Attack_Dash_038: -9063160450701354361
+      Player_Attack_Dash_039: 1998288360473905399
+      Player_Attack_Dash_040: 8483659974881173378
+      Player_Attack_Dash_041: -7888808255956671794
+      Player_Attack_Dash_042: -2738368046756291931
+      Player_Attack_Dash_043: 253051389061605402
+      Player_Attack_Dash_044: -3477568899475719972
+      Player_Attack_Dash_045: 5057145141619364388
+      Player_Attack_Dash_046: 9132064176721465935
+      Player_Attack_Dash_047: -824947500517842647
+      Player_Attack_Dash_048: -891960402294736075
+      Player_Attack_Dash_049: 5179014939820205139
+      Player_Attack_Dash_050: -2095248336400233381
+      Player_Attack_Dash_051: -3887557305777079440
+      Player_Attack_Dash_052: 314161107395257770
+      Player_Attack_Dash_053: -7732994689483020858
+      Player_Attack_Dash_054: -593652380149267050
+      Player_Attack_Dash_055: 4181974709118998048
+      Player_Attack_Dash_056: 6078376953339912098
+      Player_Attack_Dash_057: 6698185079794471402
+      Player_Attack_Dash_058: -3604800092965990921
+      Player_Attack_Dash_059: -1087006070688055684
+      Player_Attack_Dash_060: 6192001945583264323
+      Player_Attack_Dash_061: 8060184558454432962
+      Player_Attack_Dash_062: -6570476999797995312
+      Player_Attack_Dash_063: 6378818177926520640
+      Player_Attack_Dash_064: 6953102240700880586
+      Player_Attack_Dash_065: 1565197755204716246
+      Player_Attack_Dash_066: 7285072341655784479
+      Player_Attack_Dash_067: -3282699228797537299
+      Player_Attack_Dash_068: 1502009107630345968
+      Player_Attack_Dash_069: -1821872142113898737
+      Player_Attack_Dash_070: -4610047256904156446
+      Player_Attack_Dash_071: -3295811373459441527
+      Player_Attack_Dash_072: 4987493647932838598
+      Player_Attack_Dash_073: -2214723252129638248
+      Player_Attack_Dash_074: 1494994355660010861
+      Player_Attack_Dash_075: 1095832427165993511
+      Player_Attack_Dash_076: 1058340257205253077
+      Player_Attack_Dash_077: -5639377842059218920
+      Player_Attack_Dash_078: -3918896279839589346
+      Player_Attack_Dash_079: 34431909066965034
+      Player_Attack_Dash_080: -8675713006538420958
+      Player_Attack_Dash_081: -5283989783835203151
+      Player_Attack_Dash_082: -6612050429846042422
+      Player_Attack_Dash_083: -6145398077962660127
+      Player_Attack_Dash_084: -564454295027988702
+      Player_Attack_Dash_085: -5365865770492891048
+      Player_Attack_Dash_086: 7429809474434288371
+      Player_Attack_Dash_087: -5455702604753491555
+      Player_Attack_Dash_088: -3031064383584757180
+      Player_Attack_Dash_089: -2439599343871425719
+      Player_Attack_Dash_090: -7015071043517601802
+      Player_Attack_Dash_091: -2570536917035984898
+      Player_Attack_Dash_092: -401874626701099311
+      Player_Attack_Dash_093: 4880012184031581181
+      Player_Attack_Dash_094: 7588116944275889296
+      Player_Attack_Dash_095: -857617959657821649
+      Player_Attack_Dash_096: -6325648471185127470
+      Player_Attack_Dash_097: -612982817126889196
+      Player_Attack_Dash_098: 8090296899727017713
+      Player_Attack_Dash_099: 7274135387642240978
+      Player_Attack_Dash_100: 2611194601458011827
+      Player_Attack_Dash_101: -6589647141681497064
+      Player_Attack_Dash_102: -3567729658423192319
+      Player_Attack_Dash_103: 5068767534726675641
+      Player_Attack_Dash_104: -7656054018330339564
+      Player_Attack_Dash_105: 8514675395023826861
+      Player_Attack_Dash_106: -5056128249855572665
+      Player_Attack_Dash_107: 3744427376203061277
+      Player_Attack_Dash_108: -2566411819355735894
+      Player_Attack_Dash_109: 141152564159090414
+      Player_Attack_Dash_110: 790828331039804504
+      Player_Attack_Dash_111: 7208571412833700248
+      Player_Attack_Dash_112: 8873033164635362309
+      Player_Attack_Dash_113: 3843040987720488556
+      Player_Attack_Dash_114: 3093548371734358817
+      Player_Attack_Dash_115: 1761301792190945886
+      Player_Attack_Dash_116: -1096595318555718579
+      Player_Attack_Dash_117: 8891916480986306005
+      Player_Attack_Dash_118: -8707185959887612078
+      Player_Attack_Dash_119: 8496087655025956971
+      Player_Attack_Dash_120: 8296582764476026717
+      Player_Attack_Dash_121: -8379293053164743685
+      Player_Attack_Dash_122: 1133687211897398882
+      Player_Attack_Dash_123: 189113226977197699
+      Player_Attack_Dash_124: -1548169840853201804
+      Player_Attack_Dash_125: 8641093039999243674
+      Player_Attack_Dash_126: -5997102946363993113
+      Player_Attack_Dash_127: -4919187600806684561
+      Player_Attack_Dash_128: 3043723052524097437
+      Player_Attack_Dash_129: 6309916250750089144
+      Player_Attack_Dash_130: 3804620386548111119
+      Player_Attack_Dash_131: 8939485233873746818
+      Player_Attack_Dash_132: -3255006890928498942
+      Player_Attack_Dash_133: 3855977312279259311
+      Player_Attack_Dash_134: -5922049417665966273
+      Player_Attack_Dash_135: -4445554786895977902
+      Player_Attack_Dash_136: 3601454871287105033
+      Player_Attack_Dash_137: 8279299484330902709
+      Player_Attack_Dash_138: -2033982622288319422
+      Player_Attack_Dash_139: -3059562953682144303
+      Player_Attack_Dash_140: -2138548952344272615
+      Player_Attack_Dash_141: -6678811739209282529
+      Player_Attack_Dash_142: -780665849862468476
+      Player_Attack_Dash_143: -7663711442377902468
+      Player_Attack_Dash_144: -1538182612512351005
+      Player_Attack_Dash_145: -3282189554396015977
+      Player_Attack_Dash_146: -7322577557547549956
+      Player_Attack_Dash_147: -3316551482720447224
+      Player_Attack_Dash_148: 5417646203631210801
+      Player_Attack_Dash_149: 6728121874136421606
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

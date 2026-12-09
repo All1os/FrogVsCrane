@@ -1,0 +1,1451 @@
+fileFormatVersion: 2
+guid: 6c10bf5331f774c6a83d907baff76c4b
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75e5d0c5bdae24650800000000000000
+      internalID: 6215788663587823191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_001
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 320
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9959be8850202350800000000000000
+      internalID: 5989823069126482335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_002
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 320
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f1b86ead8dac1a70800000000000000
+      internalID: 8799098596003197426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_003
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 320
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a173618b9cccfc10800000000000000
+      internalID: 2088769295455842728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_004
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 320
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbd3376fbf9c11200800000000000000
+      internalID: 149122346688658879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_005
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 320
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6189a064fac402460800000000000000
+      internalID: 7214850918725621782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_006
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 320
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c7db0c3bc92bfed0800000000000000
+      internalID: -2379262025272666167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 280
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51a7ff91a0e11cc70800000000000000
+      internalID: 8989499359942900245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_008
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 280
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e87e62171e4aad30800000000000000
+      internalID: 4443449843354859750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_009
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 280
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99d8c4f6ac0077fc0800000000000000
+      internalID: -3497325716179219047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_010
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 280
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f59d63d99022a6e50800000000000000
+      internalID: 6803287611784223071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_011
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 280
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8147251774782fae0800000000000000
+      internalID: -1517001383556778984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_012
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 280
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fb6a7bfeb210bb40800000000000000
+      internalID: 5453879760217861110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_013
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 280
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3884cf3e87b7e5c80800000000000000
+      internalID: -8332086501437585277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_014
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 240
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d5a3c850015aee60800000000000000
+      internalID: 7992289550653433297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_015
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 240
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d6ba766cfdc73430800000000000000
+      internalID: 3762702497626109653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_016
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 240
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32a84de83a3d20f10800000000000000
+      internalID: 2234581064558610979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_017
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 240
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2a5201b795eb1b30800000000000000
+      internalID: 4259250312281479724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_018
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 240
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d2674c1f1acf3270800000000000000
+      internalID: 8232520878823793367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_019
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 240
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 484a4082a760e8d80800000000000000
+      internalID: -8246646745941629820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_020
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 240
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2072631655f236d0800000000000000
+      internalID: -3012075450716229589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_021
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 200
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a478222d2a2938600800000000000000
+      internalID: 469380014184499018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_022
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 200
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a18aca1da78ef4f10800000000000000
+      internalID: 2256277552537315354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_023
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 200
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45185ad36a6e25c20800000000000000
+      internalID: 3193868687432319316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_024
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 200
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a61b0630854506a0800000000000000
+      internalID: -6483699671565134171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_025
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 200
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2fefe002ffceee60800000000000000
+      internalID: 7993555026933968683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_026
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 200
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69eb134d712f4e9a0800000000000000
+      internalID: -6204568202451501418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_027
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 200
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 008a2e35e969ae3f0800000000000000
+      internalID: -870717971186407424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_028
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 160
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8ab705fb45c40da0800000000000000
+      internalID: -5979437475217032565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_029
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 160
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8abc748865c4d6d0800000000000000
+      internalID: -2966529201840276850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_030
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 160
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2137d745d5552cee0800000000000000
+      internalID: -1242336687863008494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_031
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 160
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e58bea87ad79dce20800000000000000
+      internalID: 3372518660553750622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_032
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 160
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2163519f4a9be3ec0800000000000000
+      internalID: -3585224135135644142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_033
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 160
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bcde05c9fd9c0600800000000000000
+      internalID: 435896960026598581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_034
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 160
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3588ca7677a35d630800000000000000
+      internalID: 3951128532602357843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_035
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 120
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87091fc3f3d329240800000000000000
+      internalID: 4796963894917697656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_036
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 120
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 952e505c096eaaf40800000000000000
+      internalID: 5740654184492294745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_037
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 120
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49ac90e66dbd72e90800000000000000
+      internalID: -7050424977609602412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_038
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 120
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f79fb518b4c965da0800000000000000
+      internalID: -5956401609044133505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_039
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 120
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a3969cde537e4390800000000000000
+      internalID: -7832195850685738076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_040
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 120
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e601b1f44564b2730800000000000000
+      internalID: 3975348424002965614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_041
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 120
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1404e1f222776a360800000000000000
+      internalID: 7180557644591939649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_042
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 80
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b487ae64ba0b28a0800000000000000
+      internalID: -6328953081272236871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_043
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 80
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4380a6c06e2330d20800000000000000
+      internalID: 3243492120269031476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_044
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 80
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 027ca4dececcf42a0800000000000000
+      internalID: -6750951998439635168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_045
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 80
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51f9dd66f497e80a0800000000000000
+      internalID: -6877426199012991211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_046
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 80
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96ce1d0b94b43f790800000000000000
+      internalID: -7497566174770500503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_047
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 80
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6e0c4c90a4ddd310800000000000000
+      internalID: 1431534042855771754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_048
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 80
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2c9b514748d353f0800000000000000
+      internalID: -913148498875278291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_049
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 40
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dfddb3a8f10521d0800000000000000
+      internalID: -3376290178233671722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_050
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 40
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eccb9ddf5cb7fb70800000000000000
+      internalID: 8932815505838558434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_051
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 40
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80b4b2aac35ae14d0800000000000000
+      internalID: -3161908208395924728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_052
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 40
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adf7b3bf43066b3b0800000000000000
+      internalID: -5497100514489565222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_053
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 40
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0804ee57a6af35d20800000000000000
+      internalID: 3266229489925767296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_054
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 40
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71fb62ee6b87326c0800000000000000
+      internalID: -4169356102940049641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_055
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 40
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c7e81eba7ec34770800000000000000
+      internalID: 8593939540523673540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_056
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97a919fca57650e90800000000000000
+      internalID: -7060123201106240903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Finisher_057
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 0
+        width: 51
+        height: 40
+      alignment: 9
+      pivot: {x: 0.35294, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 685ff79f1b0d74a60800000000000000
+      internalID: 7658319154180519302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Player_Attack_Finisher_000: 6215788663587823191
+      Player_Attack_Finisher_001: 5989823069126482335
+      Player_Attack_Finisher_002: 8799098596003197426
+      Player_Attack_Finisher_003: 2088769295455842728
+      Player_Attack_Finisher_004: 149122346688658879
+      Player_Attack_Finisher_005: 7214850918725621782
+      Player_Attack_Finisher_006: -2379262025272666167
+      Player_Attack_Finisher_007: 8989499359942900245
+      Player_Attack_Finisher_008: 4443449843354859750
+      Player_Attack_Finisher_009: -3497325716179219047
+      Player_Attack_Finisher_010: 6803287611784223071
+      Player_Attack_Finisher_011: -1517001383556778984
+      Player_Attack_Finisher_012: 5453879760217861110
+      Player_Attack_Finisher_013: -8332086501437585277
+      Player_Attack_Finisher_014: 7992289550653433297
+      Player_Attack_Finisher_015: 3762702497626109653
+      Player_Attack_Finisher_016: 2234581064558610979
+      Player_Attack_Finisher_017: 4259250312281479724
+      Player_Attack_Finisher_018: 8232520878823793367
+      Player_Attack_Finisher_019: -8246646745941629820
+      Player_Attack_Finisher_020: -3012075450716229589
+      Player_Attack_Finisher_021: 469380014184499018
+      Player_Attack_Finisher_022: 2256277552537315354
+      Player_Attack_Finisher_023: 3193868687432319316
+      Player_Attack_Finisher_024: -6483699671565134171
+      Player_Attack_Finisher_025: 7993555026933968683
+      Player_Attack_Finisher_026: -6204568202451501418
+      Player_Attack_Finisher_027: -870717971186407424
+      Player_Attack_Finisher_028: -5979437475217032565
+      Player_Attack_Finisher_029: -2966529201840276850
+      Player_Attack_Finisher_030: -1242336687863008494
+      Player_Attack_Finisher_031: 3372518660553750622
+      Player_Attack_Finisher_032: -3585224135135644142
+      Player_Attack_Finisher_033: 435896960026598581
+      Player_Attack_Finisher_034: 3951128532602357843
+      Player_Attack_Finisher_035: 4796963894917697656
+      Player_Attack_Finisher_036: 5740654184492294745
+      Player_Attack_Finisher_037: -7050424977609602412
+      Player_Attack_Finisher_038: -5956401609044133505
+      Player_Attack_Finisher_039: -7832195850685738076
+      Player_Attack_Finisher_040: 3975348424002965614
+      Player_Attack_Finisher_041: 7180557644591939649
+      Player_Attack_Finisher_042: -6328953081272236871
+      Player_Attack_Finisher_043: 3243492120269031476
+      Player_Attack_Finisher_044: -6750951998439635168
+      Player_Attack_Finisher_045: -6877426199012991211
+      Player_Attack_Finisher_046: -7497566174770500503
+      Player_Attack_Finisher_047: 1431534042855771754
+      Player_Attack_Finisher_048: -913148498875278291
+      Player_Attack_Finisher_049: -3376290178233671722
+      Player_Attack_Finisher_050: 8932815505838558434
+      Player_Attack_Finisher_051: -3161908208395924728
+      Player_Attack_Finisher_052: -5497100514489565222
+      Player_Attack_Finisher_053: 3266229489925767296
+      Player_Attack_Finisher_054: -4169356102940049641
+      Player_Attack_Finisher_055: 8593939540523673540
+      Player_Attack_Finisher_056: -7060123201106240903
+      Player_Attack_Finisher_057: 7658319154180519302
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

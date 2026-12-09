@@ -1,0 +1,577 @@
+fileFormatVersion: 2
+guid: 4a7a4d5053f5f4cc19e767df235fb049
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Player_Attack_Up_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 300
+        width: 89
+        height: 100
+      alignment: 9
+      pivot: {x: 0.48315, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44df96f7b0006aba0800000000000000
+      internalID: -6078170597707612860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Up_001
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 300
+        width: 89
+        height: 100
+      alignment: 9
+      pivot: {x: 0.48315, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1df5d703bb95c4d70800000000000000
+      internalID: 9028690013478281169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Up_002
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 300
+        width: 89
+        height: 100
+      alignment: 9
+      pivot: {x: 0.48315, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96cfbe8b911eeda60800000000000000
+      internalID: 7700839913443032169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Up_003
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 300
+        width: 89
+        height: 100
+      alignment: 9
+      pivot: {x: 0.48315, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53ee0a699b73a2300800000000000000
+      internalID: 228056001371237941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Up_004
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 300
+        width: 89
+        height: 100
+      alignment: 9
+      pivot: {x: 0.48315, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b846df961d60d0430800000000000000
+      internalID: 3750661561165636747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Up_005
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 200
+        width: 89
+        height: 100
+      alignment: 9
+      pivot: {x: 0.48315, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdba69d625e7c9b30800000000000000
+      internalID: 4295447037095619551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Up_006
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 200
+        width: 89
+        height: 100
+      alignment: 9
+      pivot: {x: 0.48315, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebc08415862983b90800000000000000
+      internalID: -7261893422396994370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Up_007
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 200
+        width: 89
+        height: 100
+      alignment: 9
+      pivot: {x: 0.48315, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 487fbf79d137bfec0800000000000000
+      internalID: -3532102911800903804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Up_008
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 200
+        width: 89
+        height: 100
+      alignment: 9
+      pivot: {x: 0.48315, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96c7e33cc5c0efd00800000000000000
+      internalID: 1008256959129746537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Up_009
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 200
+        width: 89
+        height: 100
+      alignment: 9
+      pivot: {x: 0.48315, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 161b8a2b048e11fb0800000000000000
+      internalID: -4678703173288283807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Up_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 100
+        width: 89
+        height: 100
+      alignment: 9
+      pivot: {x: 0.48315, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dab0b2a127ee16ba0800000000000000
+      internalID: -6097330246650229843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Up_011
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 100
+        width: 89
+        height: 100
+      alignment: 9
+      pivot: {x: 0.48315, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8d619a979b418c60800000000000000
+      internalID: 7818613542597258635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Up_012
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 100
+        width: 89
+        height: 100
+      alignment: 9
+      pivot: {x: 0.48315, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4046d6e47085c6380800000000000000
+      internalID: -8976703168852433916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Up_013
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 100
+        width: 89
+        height: 100
+      alignment: 9
+      pivot: {x: 0.48315, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1b7339a43aca4820800000000000000
+      internalID: 2903355237319539485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Up_014
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 100
+        width: 89
+        height: 100
+      alignment: 9
+      pivot: {x: 0.48315, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a829326bd673a1880800000000000000
+      internalID: -8639531990810127734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Up_015
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 89
+        height: 100
+      alignment: 9
+      pivot: {x: 0.48315, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47e4d75acac5c2f90800000000000000
+      internalID: -6977099826123157900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Up_016
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 0
+        width: 89
+        height: 100
+      alignment: 9
+      pivot: {x: 0.48315, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6151beb301aae30b0800000000000000
+      internalID: -5746969087776713450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Up_017
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 0
+        width: 89
+        height: 100
+      alignment: 9
+      pivot: {x: 0.48315, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76c9fb0e8ec979860800000000000000
+      internalID: 7536665025444813927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Up_018
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 0
+        width: 89
+        height: 100
+      alignment: 9
+      pivot: {x: 0.48315, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98d1dec94a5c67050800000000000000
+      internalID: 5798038881084185993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_Up_019
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 0
+        width: 89
+        height: 100
+      alignment: 9
+      pivot: {x: 0.48315, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2964a15c9bb16ac0800000000000000
+      internalID: -3863600725248153300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Player_Attack_Up_000: -6078170597707612860
+      Player_Attack_Up_001: 9028690013478281169
+      Player_Attack_Up_002: 7700839913443032169
+      Player_Attack_Up_003: 228056001371237941
+      Player_Attack_Up_004: 3750661561165636747
+      Player_Attack_Up_005: 4295447037095619551
+      Player_Attack_Up_006: -7261893422396994370
+      Player_Attack_Up_007: -3532102911800903804
+      Player_Attack_Up_008: 1008256959129746537
+      Player_Attack_Up_009: -4678703173288283807
+      Player_Attack_Up_010: -6097330246650229843
+      Player_Attack_Up_011: 7818613542597258635
+      Player_Attack_Up_012: -8976703168852433916
+      Player_Attack_Up_013: 2903355237319539485
+      Player_Attack_Up_014: -8639531990810127734
+      Player_Attack_Up_015: -6977099826123157900
+      Player_Attack_Up_016: -5746969087776713450
+      Player_Attack_Up_017: 7536665025444813927
+      Player_Attack_Up_018: 5798038881084185993
+      Player_Attack_Up_019: -3863600725248153300
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

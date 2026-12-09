@@ -1,0 +1,1497 @@
+fileFormatVersion: 2
+guid: 46ba8d4b3d8654c4f9e17a11334d0274
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Boss_Teleport_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 720
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e18c922876258850800000000000000
+      internalID: 6378546744658788840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_001
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 720
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7a318335ae549040800000000000000
+      internalID: 4653448378607286909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_002
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 720
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e747da06d229ad350800000000000000
+      internalID: 6042302573664105598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_003
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 720
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3fbe32cf514c3140800000000000000
+      internalID: 4700703990604545850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_004
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 720
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea693ef52a8ca1190800000000000000
+      internalID: -7990853989096515922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_005
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 720
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd63e7f1b08995dc0800000000000000
+      internalID: -3649718849466648868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_006
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 720
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6d5f0bfeee0c33f0800000000000000
+      internalID: -919843804313330326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 630
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c153e9c4bf831eda0800000000000000
+      internalID: -5917385783414737636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_008
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 630
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94ce3dae2970e9b10800000000000000
+      internalID: 1990036412930714697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_009
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 630
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 499bad7e9a5f67950800000000000000
+      internalID: 6446610026715593108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_010
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 630
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b86e2c773a97c500800000000000000
+      internalID: 416471053652355250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_011
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 630
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37542c42e47c7bd50800000000000000
+      internalID: 6753085304703436147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_012
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 630
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f9148aa62a9143a0800000000000000
+      internalID: -6682890881180886539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_013
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 630
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70da2bd4990cd5df0800000000000000
+      internalID: -189783844613608185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_014
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 540
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c2adcfe5305479c0800000000000000
+      internalID: -3930428382200880442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_015
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 540
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 771cac96f8d05e2b0800000000000000
+      internalID: -5556019655685258889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_016
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 540
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ea97315a8ad4bea0800000000000000
+      internalID: -5857816927699232023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_017
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 540
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e7e05fe0f825ba0800000000000000
+      internalID: -6101657250729918918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_018
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 540
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32f7898d939d64490800000000000000
+      internalID: -7762278065256235229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_019
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 540
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 264c6ff47d794f7f0800000000000000
+      internalID: -579671501008616350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_020
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 540
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 642180eccd8788ba0800000000000000
+      internalID: -6086482006646451642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_021
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 450
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b60b72ea9a9386df0800000000000000
+      internalID: -186835983601782677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_022
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 450
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1753738553de80540800000000000000
+      internalID: 4974486601799775601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_023
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 450
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64085822bb0334880800000000000000
+      internalID: -8627998880815546298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_024
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 450
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b26c413fcf3736c20800000000000000
+      internalID: 3198527690610361899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_025
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 450
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74d2cf5ce8c823370800000000000000
+      internalID: 8300851608032128327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_026
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 450
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6efa9ea88eeb14c0800000000000000
+      internalID: -4315593547092132246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_027
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 450
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d60b402ca12c87d50800000000000000
+      internalID: 6735346662912602221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_028
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 360
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26f008172282e30a0800000000000000
+      internalID: -6900033450686804126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_029
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 360
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42a5a3380b5064840800000000000000
+      internalID: 5207856274774579748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_030
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 360
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f1bc9d41c4db3cf0800000000000000
+      internalID: -271389425829891597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_031
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 360
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a30a94785002abf0800000000000000
+      internalID: -314688644049140824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_032
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 360
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4b78a06f7de5a020800000000000000
+      internalID: 2352547511709236044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_033
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 360
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63dc1ed142d707f90800000000000000
+      internalID: -6957923830213784266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_034
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 360
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 403332b9a8e99f840800000000000000
+      internalID: 5258408358077215492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_035
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 270
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca0c04f1941a47bb0800000000000000
+      internalID: -4939145555889569620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_036
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 270
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d80741d174d0bf2a0800000000000000
+      internalID: -6702749021329133427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_037
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 270
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b782c13c55ce16950800000000000000
+      internalID: 6440688795206297723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_038
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 270
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 670c0d8b29d5b1c00800000000000000
+      internalID: 872393837573619830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_039
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 270
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 744a569818d41a590800000000000000
+      internalID: -7664759872056613817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_040
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 270
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df69825deb51f2180800000000000000
+      internalID: -9138061209547270403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_041
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 270
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69ac7bf96a441b7a0800000000000000
+      internalID: -6363229316062917994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_042
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 180
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd0f02a337f08eb40800000000000000
+      internalID: 5469638735012360413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_043
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 180
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2466b38a683818e20800000000000000
+      internalID: 3351104212111681090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_044
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 180
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65e834fcd5dc52700800000000000000
+      internalID: 515043535196753494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_045
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 180
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f3babe72084fd8b0800000000000000
+      internalID: -5125298675371035664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_046
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 180
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1967f88baf7dbd50800000000000000
+      internalID: 6754695390839662874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_047
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 180
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e3e59b8da218fc50800000000000000
+      internalID: 6699124982294111209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_048
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 180
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 980f9da9404be4c50800000000000000
+      internalID: 6651451631543644297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_049
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 90
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 374db5019f4c1a080800000000000000
+      internalID: -9177837991604005773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_050
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 90
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19b7c47bca41d8580800000000000000
+      internalID: -8823373362906760303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_051
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 90
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 105d1d44d5ae33610800000000000000
+      internalID: 1599879978954118401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_052
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 90
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfc394648b2d3dda0800000000000000
+      internalID: -5921157396167049989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_053
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 90
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3b696ebd04ff0a50800000000000000
+      internalID: 6489673927930506045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_054
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 90
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7884dcd863b72a40800000000000000
+      internalID: 5343436745861269626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_055
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 90
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50e2dd502d1252150800000000000000
+      internalID: 5847116877135687173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_056
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c28b168bc7215b1d0800000000000000
+      internalID: -3335739622119327700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_057
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 0
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8301d0b177e06cb0800000000000000
+      internalID: -4872640321331068020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_058
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 0
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53b0e69a236753ad0800000000000000
+      internalID: -2723140439712593099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Teleport_059
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 0
+        width: 123
+        height: 90
+      alignment: 9
+      pivot: {x: 0.56911, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7c34aa63bfd70f50800000000000000
+      internalID: 6847687720121416829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Boss_Teleport_000: 6378546744658788840
+      Boss_Teleport_001: 4653448378607286909
+      Boss_Teleport_002: 6042302573664105598
+      Boss_Teleport_003: 4700703990604545850
+      Boss_Teleport_004: -7990853989096515922
+      Boss_Teleport_005: -3649718849466648868
+      Boss_Teleport_006: -919843804313330326
+      Boss_Teleport_007: -5917385783414737636
+      Boss_Teleport_008: 1990036412930714697
+      Boss_Teleport_009: 6446610026715593108
+      Boss_Teleport_010: 416471053652355250
+      Boss_Teleport_011: 6753085304703436147
+      Boss_Teleport_012: -6682890881180886539
+      Boss_Teleport_013: -189783844613608185
+      Boss_Teleport_014: -3930428382200880442
+      Boss_Teleport_015: -5556019655685258889
+      Boss_Teleport_016: -5857816927699232023
+      Boss_Teleport_017: -6101657250729918918
+      Boss_Teleport_018: -7762278065256235229
+      Boss_Teleport_019: -579671501008616350
+      Boss_Teleport_020: -6086482006646451642
+      Boss_Teleport_021: -186835983601782677
+      Boss_Teleport_022: 4974486601799775601
+      Boss_Teleport_023: -8627998880815546298
+      Boss_Teleport_024: 3198527690610361899
+      Boss_Teleport_025: 8300851608032128327
+      Boss_Teleport_026: -4315593547092132246
+      Boss_Teleport_027: 6735346662912602221
+      Boss_Teleport_028: -6900033450686804126
+      Boss_Teleport_029: 5207856274774579748
+      Boss_Teleport_030: -271389425829891597
+      Boss_Teleport_031: -314688644049140824
+      Boss_Teleport_032: 2352547511709236044
+      Boss_Teleport_033: -6957923830213784266
+      Boss_Teleport_034: 5258408358077215492
+      Boss_Teleport_035: -4939145555889569620
+      Boss_Teleport_036: -6702749021329133427
+      Boss_Teleport_037: 6440688795206297723
+      Boss_Teleport_038: 872393837573619830
+      Boss_Teleport_039: -7664759872056613817
+      Boss_Teleport_040: -9138061209547270403
+      Boss_Teleport_041: -6363229316062917994
+      Boss_Teleport_042: 5469638735012360413
+      Boss_Teleport_043: 3351104212111681090
+      Boss_Teleport_044: 515043535196753494
+      Boss_Teleport_045: -5125298675371035664
+      Boss_Teleport_046: 6754695390839662874
+      Boss_Teleport_047: 6699124982294111209
+      Boss_Teleport_048: 6651451631543644297
+      Boss_Teleport_049: -9177837991604005773
+      Boss_Teleport_050: -8823373362906760303
+      Boss_Teleport_051: 1599879978954118401
+      Boss_Teleport_052: -5921157396167049989
+      Boss_Teleport_053: 6489673927930506045
+      Boss_Teleport_054: 5343436745861269626
+      Boss_Teleport_055: 5847116877135687173
+      Boss_Teleport_056: -3335739622119327700
+      Boss_Teleport_057: -4872640321331068020
+      Boss_Teleport_058: -2723140439712593099
+      Boss_Teleport_059: 6847687720121416829
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

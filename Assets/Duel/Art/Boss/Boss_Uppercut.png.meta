@@ -1,0 +1,1267 @@
+fileFormatVersion: 2
+guid: c4ccf7c08e2214a8190b9dc2a2bb17a3
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Boss_Uppercut_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1740
+        width: 270
+        height: 290
+      alignment: 9
+      pivot: {x: 0.52222, y: 0.16897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 694ee471f5ae0ede0800000000000000
+      internalID: -1305786197803604842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Uppercut_001
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 1740
+        width: 270
+        height: 290
+      alignment: 9
+      pivot: {x: 0.52222, y: 0.16897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 698b1ffd4993364c0800000000000000
+      internalID: -4295526308006217578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Uppercut_002
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 1740
+        width: 270
+        height: 290
+      alignment: 9
+      pivot: {x: 0.52222, y: 0.16897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 366cd220679497060800000000000000
+      internalID: 6951668271014594147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Uppercut_003
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 1740
+        width: 270
+        height: 290
+      alignment: 9
+      pivot: {x: 0.52222, y: 0.16897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aee485e4a47038060800000000000000
+      internalID: 6954410265313562346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Uppercut_004
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 1740
+        width: 270
+        height: 290
+      alignment: 9
+      pivot: {x: 0.52222, y: 0.16897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48210b28682693d20800000000000000
+      internalID: 3258744135236981380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Uppercut_005
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 1740
+        width: 270
+        height: 290
+      alignment: 9
+      pivot: {x: 0.52222, y: 0.16897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b84551674d76abf0800000000000000
+      internalID: -313425378526541642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Uppercut_006
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 1740
+        width: 270
+        height: 290
+      alignment: 9
+      pivot: {x: 0.52222, y: 0.16897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13908fb5eef6d5310800000000000000
+      internalID: 1395394529090603313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Uppercut_007
+      rect:
+        serializedVersion: 2
+        x: 1890
+        y: 1740
+        width: 270
+        height: 290
+      alignment: 9
+      pivot: {x: 0.52222, y: 0.16897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c9038ea3707d5bb0800000000000000
+      internalID: -4945673173631563328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Uppercut_008
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1450
+        width: 270
+        height: 290
+      alignment: 9
+      pivot: {x: 0.52222, y: 0.16897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7b70baa3185e1d50800000000000000
+      internalID: 6709897336319933308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Uppercut_009
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 1450
+        width: 270
+        height: 290
+      alignment: 9
+      pivot: {x: 0.52222, y: 0.16897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e0b8eda3d5ed8070800000000000000
+      internalID: 8110391201282699488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Uppercut_010
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 1450
+        width: 270
+        height: 290
+      alignment: 9
+      pivot: {x: 0.52222, y: 0.16897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31eab95dc57da9ae0800000000000000
+      internalID: -1541683128700260845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Uppercut_011
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 1450
+        width: 270
+        height: 290
+      alignment: 9
+      pivot: {x: 0.52222, y: 0.16897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caf9756e410f6b270800000000000000
+      internalID: 8266058138639638444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Uppercut_012
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 1450
+        width: 270
+        height: 290
+      alignment: 9
+      pivot: {x: 0.52222, y: 0.16897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e05dbb4feb0e95ce0800000000000000
+      internalID: -1415853497076951794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Uppercut_013
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 1450
+        width: 270
+        height: 290
+      alignment: 9
+      pivot: {x: 0.52222, y: 0.16897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13d3e0d6f36832590800000000000000
+      internalID: -7700163330902704847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Uppercut_014
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 1450
+        width: 270
+        height: 290
+      alignment: 9
+      pivot: {x: 0.52222, y: 0.16897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 458f22d7bcee46bd0800000000000000
+      internalID: -2637720923987052460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Uppercut_015
+      rect:
+        serializedVersion: 2
+        x: 1890
+        y: 1450
+        width: 270
+        height: 290
+      alignment: 9
+      pivot: {x: 0.52222, y: 0.16897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ee44c0ac2977f7e0800000000000000
+      internalID: -1731782299117924633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Uppercut_016
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1160
+        width: 270
+        height: 290
+      alignment: 9
+      pivot: {x: 0.52222, y: 0.16897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c051b82dfb460ac30800000000000000
+      internalID: 4368602413583242508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Uppercut_017
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 1160
+        width: 270
+        height: 290
+      alignment: 9
+      pivot: {x: 0.52222, y: 0.16897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09c9d7cd709864c00800000000000000
+      internalID: 884545043681877136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Uppercut_018
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 1160
+        width: 270
+        height: 290
+      alignment: 9
+      pivot: {x: 0.52222, y: 0.16897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 087d665adafc9d110800000000000000
+      internalID: 1286287513302259584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Uppercut_019
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 1160
+        width: 270
+        height: 290
+      alignment: 9
+      pivot: {x: 0.52222, y: 0.16897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17f6a94f8dfe221c0800000000000000
+      internalID: -4529794560085561487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Uppercut_020
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 1160
+        width: 270
+        height: 290
+      alignment: 9
+      pivot: {x: 0.52222, y: 0.16897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00c9816fe5a37c0d0800000000000000
+      internalID: -3402686813924975616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Uppercut_021
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 1160
+        width: 270
+        height: 290
+      alignment: 9
+      pivot: {x: 0.52222, y: 0.16897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4ea82720bd9352e0800000000000000
+      internalID: -2138192018174071220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Uppercut_022
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 1160
+        width: 270
+        height: 290
+      alignment: 9
+      pivot: {x: 0.52222, y: 0.16897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5baf03565c00437c0800000000000000
+      internalID: -4092645313566672203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Uppercut_023
+      rect:
+        serializedVersion: 2
+        x: 1890
+        y: 1160
+        width: 270
+        height: 290
+      alignment: 9
+      pivot: {x: 0.52222, y: 0.16897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ea940aec941f39d0800000000000000
+      internalID: -2792490579772794144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Uppercut_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 870
+        width: 270
+        height: 290
+      alignment: 9
+      pivot: {x: 0.52222, y: 0.16897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d74e1c5e2f204a0d0800000000000000
+      internalID: -3412599375379962755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Uppercut_025
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 870
+        width: 270
+        height: 290
+      alignment: 9
+      pivot: {x: 0.52222, y: 0.16897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5321a70bd11807c0800000000000000
+      internalID: -4105011427924696229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Uppercut_026
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 870
+        width: 270
+        height: 290
+      alignment: 9
+      pivot: {x: 0.52222, y: 0.16897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00606ed9921f22170800000000000000
+      internalID: 8152343436539069952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Uppercut_027
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 870
+        width: 270
+        height: 290
+      alignment: 9
+      pivot: {x: 0.52222, y: 0.16897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd7c99b84a284c950800000000000000
+      internalID: 6468438608039233503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Uppercut_028
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 870
+        width: 270
+        height: 290
+      alignment: 9
+      pivot: {x: 0.52222, y: 0.16897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df12a3dd31ec97bc0800000000000000
+      internalID: -3784767427116916227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Uppercut_029
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 870
+        width: 270
+        height: 290
+      alignment: 9
+      pivot: {x: 0.52222, y: 0.16897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aab917328a7e5380800000000000000
+      internalID: -8980605907241420126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Uppercut_030
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 870
+        width: 270
+        height: 290
+      alignment: 9
+      pivot: {x: 0.52222, y: 0.16897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d1b441a2a6f4c0e0800000000000000
+      internalID: -2250402735427636784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Uppercut_031
+      rect:
+        serializedVersion: 2
+        x: 1890
+        y: 870
+        width: 270
+        height: 290
+      alignment: 9
+      pivot: {x: 0.52222, y: 0.16897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09e74254c703e9f50800000000000000
+      internalID: 6889997790217535120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Uppercut_032
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 580
+        width: 270
+        height: 290
+      alignment: 9
+      pivot: {x: 0.52222, y: 0.16897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88c1ff77d3808dee0800000000000000
+      internalID: -1236229037613966200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Uppercut_033
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 580
+        width: 270
+        height: 290
+      alignment: 9
+      pivot: {x: 0.52222, y: 0.16897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d6b275c8fdeaf810800000000000000
+      internalID: 1800012653808236247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Uppercut_034
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 580
+        width: 270
+        height: 290
+      alignment: 9
+      pivot: {x: 0.52222, y: 0.16897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 173a234463d295e00800000000000000
+      internalID: 1033907300553892721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Uppercut_035
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 580
+        width: 270
+        height: 290
+      alignment: 9
+      pivot: {x: 0.52222, y: 0.16897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd1811565b338e6f0800000000000000
+      internalID: -655216891604663843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Uppercut_036
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 580
+        width: 270
+        height: 290
+      alignment: 9
+      pivot: {x: 0.52222, y: 0.16897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59d2905ff871fef20800000000000000
+      internalID: 3454005346275241365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Uppercut_037
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 580
+        width: 270
+        height: 290
+      alignment: 9
+      pivot: {x: 0.52222, y: 0.16897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3b37ac5ace654f00800000000000000
+      internalID: 1100407499378867003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Uppercut_038
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 580
+        width: 270
+        height: 290
+      alignment: 9
+      pivot: {x: 0.52222, y: 0.16897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d809c5dfc95dc0290800000000000000
+      internalID: -7922722774209228659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Uppercut_039
+      rect:
+        serializedVersion: 2
+        x: 1890
+        y: 580
+        width: 270
+        height: 290
+      alignment: 9
+      pivot: {x: 0.52222, y: 0.16897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f28b2af95210fdc60800000000000000
+      internalID: 7844990337006352431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Uppercut_040
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 290
+        width: 270
+        height: 290
+      alignment: 9
+      pivot: {x: 0.52222, y: 0.16897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 582e731fb77d118d0800000000000000
+      internalID: -2877281759585115515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Uppercut_041
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 290
+        width: 270
+        height: 290
+      alignment: 9
+      pivot: {x: 0.52222, y: 0.16897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a35062b9fe842020800000000000000
+      internalID: 2316133311465935780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Uppercut_042
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 290
+        width: 270
+        height: 290
+      alignment: 9
+      pivot: {x: 0.52222, y: 0.16897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bdf5d6ccab8113d0800000000000000
+      internalID: -3237653082916127312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Uppercut_043
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 290
+        width: 270
+        height: 290
+      alignment: 9
+      pivot: {x: 0.52222, y: 0.16897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23087a210a7cdb930800000000000000
+      internalID: 4160701121081868338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Uppercut_044
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 290
+        width: 270
+        height: 290
+      alignment: 9
+      pivot: {x: 0.52222, y: 0.16897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38120253b41b43be0800000000000000
+      internalID: -1498377839435570813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Uppercut_045
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 290
+        width: 270
+        height: 290
+      alignment: 9
+      pivot: {x: 0.52222, y: 0.16897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b800330429a4b4210800000000000000
+      internalID: 1318229307938766987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Uppercut_046
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 290
+        width: 270
+        height: 290
+      alignment: 9
+      pivot: {x: 0.52222, y: 0.16897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 376f668273d393ac0800000000000000
+      internalID: -3874998697265269133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Uppercut_047
+      rect:
+        serializedVersion: 2
+        x: 1890
+        y: 290
+        width: 270
+        height: 290
+      alignment: 9
+      pivot: {x: 0.52222, y: 0.16897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 142c483672685a5f0800000000000000
+      internalID: -746042659528457663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Uppercut_048
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 270
+        height: 290
+      alignment: 9
+      pivot: {x: 0.52222, y: 0.16897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3278592ca773126c0800000000000000
+      internalID: -4169990779578251485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Uppercut_049
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 0
+        width: 270
+        height: 290
+      alignment: 9
+      pivot: {x: 0.52222, y: 0.16897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4dfd3108ff52a2b0800000000000000
+      internalID: -5574787869953884849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Boss_Uppercut_000: -1305786197803604842
+      Boss_Uppercut_001: -4295526308006217578
+      Boss_Uppercut_002: 6951668271014594147
+      Boss_Uppercut_003: 6954410265313562346
+      Boss_Uppercut_004: 3258744135236981380
+      Boss_Uppercut_005: -313425378526541642
+      Boss_Uppercut_006: 1395394529090603313
+      Boss_Uppercut_007: -4945673173631563328
+      Boss_Uppercut_008: 6709897336319933308
+      Boss_Uppercut_009: 8110391201282699488
+      Boss_Uppercut_010: -1541683128700260845
+      Boss_Uppercut_011: 8266058138639638444
+      Boss_Uppercut_012: -1415853497076951794
+      Boss_Uppercut_013: -7700163330902704847
+      Boss_Uppercut_014: -2637720923987052460
+      Boss_Uppercut_015: -1731782299117924633
+      Boss_Uppercut_016: 4368602413583242508
+      Boss_Uppercut_017: 884545043681877136
+      Boss_Uppercut_018: 1286287513302259584
+      Boss_Uppercut_019: -4529794560085561487
+      Boss_Uppercut_020: -3402686813924975616
+      Boss_Uppercut_021: -2138192018174071220
+      Boss_Uppercut_022: -4092645313566672203
+      Boss_Uppercut_023: -2792490579772794144
+      Boss_Uppercut_024: -3412599375379962755
+      Boss_Uppercut_025: -4105011427924696229
+      Boss_Uppercut_026: 8152343436539069952
+      Boss_Uppercut_027: 6468438608039233503
+      Boss_Uppercut_028: -3784767427116916227
+      Boss_Uppercut_029: -8980605907241420126
+      Boss_Uppercut_030: -2250402735427636784
+      Boss_Uppercut_031: 6889997790217535120
+      Boss_Uppercut_032: -1236229037613966200
+      Boss_Uppercut_033: 1800012653808236247
+      Boss_Uppercut_034: 1033907300553892721
+      Boss_Uppercut_035: -655216891604663843
+      Boss_Uppercut_036: 3454005346275241365
+      Boss_Uppercut_037: 1100407499378867003
+      Boss_Uppercut_038: -7922722774209228659
+      Boss_Uppercut_039: 7844990337006352431
+      Boss_Uppercut_040: -2877281759585115515
+      Boss_Uppercut_041: 2316133311465935780
+      Boss_Uppercut_042: -3237653082916127312
+      Boss_Uppercut_043: 4160701121081868338
+      Boss_Uppercut_044: -1498377839435570813
+      Boss_Uppercut_045: 1318229307938766987
+      Boss_Uppercut_046: -3874998697265269133
+      Boss_Uppercut_047: -746042659528457663
+      Boss_Uppercut_048: -4169990779578251485
+      Boss_Uppercut_049: -5574787869953884849
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,2049 @@
+fileFormatVersion: 2
+guid: e66acf8d3fcca46758813c49258b6495
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Boss_Stand_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 720
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43d39bad529382530800000000000000
+      internalID: 3830374317824752948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_001
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 720
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 778fd1657e33c1b30800000000000000
+      internalID: 4259336416260913271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_002
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 720
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88e5a2af89ae30c40800000000000000
+      internalID: 5477479514565664392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_003
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 720
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f5bc97e435db99c0800000000000000
+      internalID: -3919304627495062028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_004
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 720
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21c88a3aa067a04d0800000000000000
+      internalID: -3167589599834239982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_005
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 720
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9acef64f2d746b3b0800000000000000
+      internalID: -5497127323789431639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_006
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 720
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c107b17afaa6f4780800000000000000
+      internalID: -8696615052773724132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_007
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 720
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c54e5a611f8816f0800000000000000
+      internalID: -713663235976444473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_008
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 720
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9405bc638b03f06d0800000000000000
+      internalID: -3022143257190903735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_009
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 720
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9ec914ec9b6be710800000000000000
+      internalID: 1723589603985313435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 630
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 428f38424a0c585b0800000000000000
+      internalID: -5366671569722279900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_011
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 630
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 994522a71b8a888f0800000000000000
+      internalID: -537994675259026279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_012
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 630
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71d338a3001a898d0800000000000000
+      internalID: -2839342542703346409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_013
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 630
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 094bc53d75da48f80800000000000000
+      internalID: -8105162836640222064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_014
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 630
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce8eaf414f39f9c10800000000000000
+      internalID: 2062529830892267756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_015
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 630
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92bb939d0ea4496f0800000000000000
+      internalID: -678835314248533207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_016
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 630
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faf6e4aece6b52950800000000000000
+      internalID: 6423741572173426607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_017
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 630
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86ec6ee81482d15f0800000000000000
+      internalID: -784426498057122200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_018
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 630
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff125847cc8303db0800000000000000
+      internalID: -4814285550879694337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_019
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 630
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a711b7cd3bd33160800000000000000
+      internalID: 7004182903881013152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 540
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 730d7c7c583a137d0800000000000000
+      internalID: -2940389286718484425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_021
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 540
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a977b067efc28010800000000000000
+      internalID: 1189741844246264229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_022
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 540
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e457e10846f37940800000000000000
+      internalID: 5292844776220480740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_023
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 540
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63bd7f3fa272d1240800000000000000
+      internalID: 4764007046263069494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_024
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 540
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc35a274e6eaa2bf0800000000000000
+      internalID: -348274232504200241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_025
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 540
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b26fd808b0ceddb70800000000000000
+      internalID: 8925549570663773739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_026
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 540
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1676dc3d93d3f4e0800000000000000
+      internalID: -1948981541437278689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_027
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 540
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 740f1221a37fd5a70800000000000000
+      internalID: 8817475474245677127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_028
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 540
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8527d83c85fdf9040800000000000000
+      internalID: 4656686112055325272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_029
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 540
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96b4ced968a0cf490800000000000000
+      internalID: -7711276888673727639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_030
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 450
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb30dc3b5233b2830800000000000000
+      internalID: 4047384927145886655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_031
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 450
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f903c1247073f4710800000000000000
+      internalID: 1679621690345926815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_032
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 450
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39340c091b8fdfdc0800000000000000
+      internalID: -3603450685305109613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_033
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 450
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e82f0f7102cc10f60800000000000000
+      internalID: 7998898851399398030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_034
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 450
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a665547e39b7a3b0800000000000000
+      internalID: -5501224741918906715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_035
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 450
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6a756a76c90b6da0800000000000000
+      internalID: -5950651734578333078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_036
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 450
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2356bf7a2141fb440800000000000000
+      internalID: 4953700185491072306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_037
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 450
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2af44b8100df90c40800000000000000
+      internalID: 5479188598529216418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_038
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 450
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdccf10493a5a93e0800000000000000
+      internalID: -2046223878751007524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_039
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 450
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf19a0cc6289330a0800000000000000
+      internalID: -6903006511429414404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_040
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 360
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfc77c338eebe7580800000000000000
+      internalID: -8827408315089191685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_041
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 360
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da3bcefa1f9bf0240800000000000000
+      internalID: 4760227778843685805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_042
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 360
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8e79f1c5ea3b45a0800000000000000
+      internalID: -6536065675721867636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_043
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 360
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eef5ab05007438c80800000000000000
+      internalID: -8321729619770581010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_044
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 360
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5449b4ea2da849010800000000000000
+      internalID: 1194732438631978053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_045
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 360
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 743364c8345ebbf50800000000000000
+      internalID: 6898359332527027015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_046
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 360
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c9003c2c7060f100800000000000000
+      internalID: 139717674882042308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_047
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 360
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 796e44bd679ef4000800000000000000
+      internalID: 22493219854280343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_048
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 360
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53124680b97505570800000000000000
+      internalID: 8453352823946748213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_049
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 360
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61b0affd8c31197a0800000000000000
+      internalID: -6372290244280448234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_050
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 270
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa6ad808530d5ae80800000000000000
+      internalID: -8167893420957915478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_051
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 270
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00768ca3160424ed0800000000000000
+      internalID: -2431310062484429056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_052
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 270
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27c1c05b0add49720800000000000000
+      internalID: 2852148146334342258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_053
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 270
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e67196f0d0f512a0800000000000000
+      internalID: -6767238084773710110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_054
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 270
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42cb3dba20f3bb750800000000000000
+      internalID: 6321715782649887780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_055
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 270
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ab47954ce6f91630800000000000000
+      internalID: 3898418447106132897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_056
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 270
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1349f2f71e4c00c0800000000000000
+      internalID: -4608222453939223778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_057
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 270
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b802e3ce9b145ba0800000000000000
+      internalID: -6101221226475026250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_058
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 270
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fccfdf3ec4b2c7850800000000000000
+      internalID: 6376018781692361935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_059
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 270
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c5f0d56dfc98b7d0800000000000000
+      internalID: -2902397347691432508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_060
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 180
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a109ec006ff3f790800000000000000
+      internalID: -7497368166643203680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_061
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 180
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c55fef6852333a340800000000000000
+      internalID: 4873795458016671068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_062
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 180
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3b915ab41002f040800000000000000
+      internalID: 4679803051816622911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_063
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 180
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abb080fff21548bc0800000000000000
+      internalID: -3781808520500343878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_064
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 180
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 403193d0aac888740800000000000000
+      internalID: 5154524435519705860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_065
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 180
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c6edb6c6d2ab89d0800000000000000
+      internalID: -2770942102375373115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_066
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 180
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a8a9003ba1ee8a10800000000000000
+      internalID: 1913715017040636070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_067
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 180
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69f6c9b62be072710800000000000000
+      internalID: 1668318346436439958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_068
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 180
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5501c163c00ffa5f0800000000000000
+      internalID: -743111478254759851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_069
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 180
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f36b241e5e4a534a0800000000000000
+      internalID: -6614199170489993665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_070
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 90
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55d87093b0f0e4a60800000000000000
+      internalID: 7660076557079645525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_071
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 90
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2422438929ca1ce0800000000000000
+      internalID: -1433612351231089618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_072
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 90
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8162396ef65facef0800000000000000
+      internalID: -86987381821725160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_073
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 90
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a133fd4a0b7477b50800000000000000
+      internalID: 6590815403685917466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_074
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 90
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 934dcc815398f7640800000000000000
+      internalID: 5079929765839557689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_075
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 90
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bf67e3ca32fff860800000000000000
+      internalID: 7566032233214472112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_076
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 90
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 282a5abc6ca7836f0800000000000000
+      internalID: -704678347444739454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_077
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 90
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebb913449ac0b7e10800000000000000
+      internalID: 2196363164406356926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_078
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 90
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf61d3f6c3bb84240800000000000000
+      internalID: 4776273273065117436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_079
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 90
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 405619d8286186bb0800000000000000
+      internalID: -4942675841062443772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_080
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bc14c66adcbfe3d0800000000000000
+      internalID: -3175111566059889481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_081
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 0
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e2dcf399b3459160800000000000000
+      internalID: 7031600857539728104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_082
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 0
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70f454694064e4f30800000000000000
+      internalID: 4561660458087829255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Stand_083
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 0
+        width: 79
+        height: 90
+      alignment: 9
+      pivot: {x: 0.41772, y: 0.53333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 352e2fc6a56c59f00800000000000000
+      internalID: 1123021773776020051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Boss_Stand_000: 3830374317824752948
+      Boss_Stand_001: 4259336416260913271
+      Boss_Stand_002: 5477479514565664392
+      Boss_Stand_003: -3919304627495062028
+      Boss_Stand_004: -3167589599834239982
+      Boss_Stand_005: -5497127323789431639
+      Boss_Stand_006: -8696615052773724132
+      Boss_Stand_007: -713663235976444473
+      Boss_Stand_008: -3022143257190903735
+      Boss_Stand_009: 1723589603985313435
+      Boss_Stand_010: -5366671569722279900
+      Boss_Stand_011: -537994675259026279
+      Boss_Stand_012: -2839342542703346409
+      Boss_Stand_013: -8105162836640222064
+      Boss_Stand_014: 2062529830892267756
+      Boss_Stand_015: -678835314248533207
+      Boss_Stand_016: 6423741572173426607
+      Boss_Stand_017: -784426498057122200
+      Boss_Stand_018: -4814285550879694337
+      Boss_Stand_019: 7004182903881013152
+      Boss_Stand_020: -2940389286718484425
+      Boss_Stand_021: 1189741844246264229
+      Boss_Stand_022: 5292844776220480740
+      Boss_Stand_023: 4764007046263069494
+      Boss_Stand_024: -348274232504200241
+      Boss_Stand_025: 8925549570663773739
+      Boss_Stand_026: -1948981541437278689
+      Boss_Stand_027: 8817475474245677127
+      Boss_Stand_028: 4656686112055325272
+      Boss_Stand_029: -7711276888673727639
+      Boss_Stand_030: 4047384927145886655
+      Boss_Stand_031: 1679621690345926815
+      Boss_Stand_032: -3603450685305109613
+      Boss_Stand_033: 7998898851399398030
+      Boss_Stand_034: -5501224741918906715
+      Boss_Stand_035: -5950651734578333078
+      Boss_Stand_036: 4953700185491072306
+      Boss_Stand_037: 5479188598529216418
+      Boss_Stand_038: -2046223878751007524
+      Boss_Stand_039: -6903006511429414404
+      Boss_Stand_040: -8827408315089191685
+      Boss_Stand_041: 4760227778843685805
+      Boss_Stand_042: -6536065675721867636
+      Boss_Stand_043: -8321729619770581010
+      Boss_Stand_044: 1194732438631978053
+      Boss_Stand_045: 6898359332527027015
+      Boss_Stand_046: 139717674882042308
+      Boss_Stand_047: 22493219854280343
+      Boss_Stand_048: 8453352823946748213
+      Boss_Stand_049: -6372290244280448234
+      Boss_Stand_050: -8167893420957915478
+      Boss_Stand_051: -2431310062484429056
+      Boss_Stand_052: 2852148146334342258
+      Boss_Stand_053: -6767238084773710110
+      Boss_Stand_054: 6321715782649887780
+      Boss_Stand_055: 3898418447106132897
+      Boss_Stand_056: -4608222453939223778
+      Boss_Stand_057: -6101221226475026250
+      Boss_Stand_058: 6376018781692361935
+      Boss_Stand_059: -2902397347691432508
+      Boss_Stand_060: -7497368166643203680
+      Boss_Stand_061: 4873795458016671068
+      Boss_Stand_062: 4679803051816622911
+      Boss_Stand_063: -3781808520500343878
+      Boss_Stand_064: 5154524435519705860
+      Boss_Stand_065: -2770942102375373115
+      Boss_Stand_066: 1913715017040636070
+      Boss_Stand_067: 1668318346436439958
+      Boss_Stand_068: -743111478254759851
+      Boss_Stand_069: -6614199170489993665
+      Boss_Stand_070: 7660076557079645525
+      Boss_Stand_071: -1433612351231089618
+      Boss_Stand_072: -86987381821725160
+      Boss_Stand_073: 6590815403685917466
+      Boss_Stand_074: 5079929765839557689
+      Boss_Stand_075: 7566032233214472112
+      Boss_Stand_076: -704678347444739454
+      Boss_Stand_077: 2196363164406356926
+      Boss_Stand_078: 4776273273065117436
+      Boss_Stand_079: -4942675841062443772
+      Boss_Stand_080: -3175111566059889481
+      Boss_Stand_081: 7031600857539728104
+      Boss_Stand_082: 4561660458087829255
+      Boss_Stand_083: 1123021773776020051
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

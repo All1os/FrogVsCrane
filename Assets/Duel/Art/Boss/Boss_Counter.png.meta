@@ -1,0 +1,2601 @@
+fileFormatVersion: 2
+guid: fb286680dc1e94c369601f78eab7f79a
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Boss_Counter_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1425
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c818bb3b21649ddc0800000000000000
+      internalID: -3613780179849346676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_001
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 1425
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4597c641a6581b100800000000000000
+      internalID: 122025355571394900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_002
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 1425
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3def09cbaab67440800000000000000
+      internalID: 4933335688806395194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_003
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 1425
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c85c637efe909d80800000000000000
+      internalID: -8245916102020015936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_004
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 1425
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8279de89abe9697a0800000000000000
+      internalID: -6370730098602174680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_005
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 1425
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e986ddd490523e80800000000000000
+      internalID: -8200403371181045276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_006
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 1425
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eca43fd36052a400800000000000000
+      internalID: 333917712255593702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1330
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcb2338fdf4795fb0800000000000000
+      internalID: -4658563705398416433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_008
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 1330
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d9afbf4480469f60800000000000000
+      internalID: 8040685121734420948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_009
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 1330
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3ceff934eff97db0800000000000000
+      internalID: -4793518972668482499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_010
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 1330
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c581e354c8664490800000000000000
+      internalID: -7762401715296303679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_011
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 1330
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 157cf2a43c1661d30800000000000000
+      internalID: 4401813177192400721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_012
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 1330
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b806530bd48039bb0800000000000000
+      internalID: -4930588037278769013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_013
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 1330
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9e7f409fc2bacac0800000000000000
+      internalID: -3834055528203452770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_014
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1235
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f00f9e383e804c0c0800000000000000
+      internalID: -4556507149728354289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_015
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 1235
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25712b862ccb70e40800000000000000
+      internalID: 5622670202961532754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_016
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 1235
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e5212fda76a09970800000000000000
+      internalID: 8759684321895327203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_017
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 1235
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d0f79c50036ec1e0800000000000000
+      internalID: -2175692716768759594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_018
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 1235
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21d12d6b891711cc0800000000000000
+      internalID: -3742084914651980526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_019
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 1235
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4bb98766dc5670a0800000000000000
+      internalID: -6884212904459388086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_020
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 1235
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9666e467b335d410800000000000000
+      internalID: 1501162913562781338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_021
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1140
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 945765425c0161a00800000000000000
+      internalID: 726786828771161417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_022
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 1140
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d87542e58831a470800000000000000
+      internalID: 8404060527328065753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_023
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 1140
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f71f6c88fd762a70800000000000000
+      internalID: 8801861028203665396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_024
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 1140
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a5fd3e51f371fc30800000000000000
+      internalID: 4391418592168375721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_025
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 1140
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8471ac23beab8df0800000000000000
+      internalID: -176855675779844980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_026
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 1140
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4086a76c395a54eb0800000000000000
+      internalID: -4736197379001522172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_027
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 1140
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4004b923029481e90800000000000000
+      internalID: -7054808413639065596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_028
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1045
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d52dbd66c5170630800000000000000
+      internalID: 3893104344873903568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_029
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 1045
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c5d1dce1bec84cc0800000000000000
+      internalID: -3726501428071377465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_030
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 1045
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd61bf89a31bc4da0800000000000000
+      internalID: -5959193341685197092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_031
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 1045
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7f1245814aba5350800000000000000
+      internalID: 6006317843623321469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_032
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 1045
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f19edccaed1ed930800000000000000
+      internalID: 4169803199288349170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_033
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 1045
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 723a03786a222e1d0800000000000000
+      internalID: -3323055476417977561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_034
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 1045
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2e15f412353133e0800000000000000
+      internalID: -2075819464024842705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_035
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 950
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a718527be28954760800000000000000
+      internalID: 7441521285708218746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_036
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 950
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9634272660c530c0800000000000000
+      internalID: -4596556299685841251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_037
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 950
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fff70a6218ff7ca0800000000000000
+      internalID: -6016817819171684362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_038
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 950
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd344cb1bf57dcb00800000000000000
+      internalID: 850465626005980125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_039
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 950
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e5865297e5eb3650800000000000000
+      internalID: 6213812893643081186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_040
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 950
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a38409144160373c0800000000000000
+      internalID: -4363136929922791366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_041
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 950
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a23c5d3ceb73f620800000000000000
+      internalID: 2806723247353901731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_042
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 855
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3e53c674613b47d0800000000000000
+      internalID: -2933196424742740421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_043
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 855
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebd081d3161d8e330800000000000000
+      internalID: 3740469706098216382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_044
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 855
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 542df66d3a4ef0e60800000000000000
+      internalID: 7930808861151187525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_045
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 855
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1303600109eb323e0800000000000000
+      internalID: -2079609076961628111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_046
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 855
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4e8c7d62a4a53390800000000000000
+      internalID: -7839178558839943602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_047
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 855
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91b3cee1d74ca1740800000000000000
+      internalID: 5123623567756114713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_048
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 855
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc2cfc54a6588da60800000000000000
+      internalID: 7699050254474134221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_049
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 760
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c20f42a27c9003290800000000000000
+      internalID: -7912813794279755732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_050
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 760
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9bbde939e1623590800000000000000
+      internalID: -7695981158895600738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_051
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 760
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99b517d624f214570800000000000000
+      internalID: 8449086338274253721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_052
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 760
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eff2fb880eb00010800000000000000
+      internalID: 1153130448523821028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_053
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 760
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f30eccaac33e3c00800000000000000
+      internalID: 882199522586788851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_054
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 760
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a03ef606d9ca1e00800000000000000
+      internalID: 1016346587002974371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_055
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 760
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e05da47254408200800000000000000
+      internalID: 180219106030342369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_056
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 665
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74ef097263f9fe300800000000000000
+      internalID: 283620356488494663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_057
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 665
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1f19537580d9fa00800000000000000
+      internalID: 790892481164680990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_058
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 665
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd74760a0ac187300800000000000000
+      internalID: 249981255530530781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_059
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 665
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 788357331b20792d0800000000000000
+      internalID: -3272143644165588857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_060
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 665
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77adf2e1037f512a0800000000000000
+      internalID: -6767231079017358729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_061
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 665
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3decddff940f900b0800000000000000
+      internalID: -5761810047627833645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_062
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 665
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 672b082362e848ea0800000000000000
+      internalID: -5871411719477087626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_063
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 570
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab4fba0575450caf0800000000000000
+      internalID: -378209634706787142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_064
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 570
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2405fcc4d1964e580800000000000000
+      internalID: -8798792197411483582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_065
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 570
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5db2de5ac0665210800000000000000
+      internalID: 1321349962970348894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_066
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 570
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2229e4c95c10b7500800000000000000
+      internalID: 394911340567630370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_067
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 570
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43603ebb4904612e0800000000000000
+      internalID: -2155464364098648524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_068
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 570
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9b787dc0f9cd5370800000000000000
+      internalID: 8313022523272362909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_069
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 570
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f10cd65cbafab0920800000000000000
+      internalID: 2957650732585435167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_070
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 475
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4f3a94dfec571b70800000000000000
+      internalID: 8869660176263298895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_071
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 475
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ace8a07f4a143b130800000000000000
+      internalID: 3581278305464782538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_072
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 475
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d61d347fa9d52fe0800000000000000
+      internalID: -1214325176913815848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_073
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 475
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff95be025143a7070800000000000000
+      internalID: 8104847744757881343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_074
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 475
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f1c6f3c4c4d63090800000000000000
+      internalID: -8055016941939146254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_075
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 475
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22d77a0ae0a815f30800000000000000
+      internalID: 4562579692932529442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_076
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 475
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06bcba3eb247a1410800000000000000
+      internalID: 1448597962005138272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_077
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 380
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfd53bf0f1ff4ef60800000000000000
+      internalID: 8062849741772512764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_078
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 380
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9180de9b1fe902620800000000000000
+      internalID: 2747370533739628569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_079
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 380
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3d3f3676ccef5fd0800000000000000
+      internalID: -2350900143332573894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_080
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 380
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e22192e7a9f13f2c0800000000000000
+      internalID: -4399137662608797138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_081
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 380
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3c83d1e935267cd0800000000000000
+      internalID: -2560818407581447108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_082
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 380
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e5bfbccf7dd14cf0800000000000000
+      internalID: -269690961699818010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_083
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 380
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18ff46807795a5c20800000000000000
+      internalID: 3195965253349605249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_084
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 285
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea55efcdf8a61ff50800000000000000
+      internalID: 6913424069110945198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_085
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 285
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03de50c0ffb428fe0800000000000000
+      internalID: -1188303792881930960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_086
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 285
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9747f9403598f960800000000000000
+      internalID: 7636017202838587294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_087
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 285
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04c6e0d62d38a9710800000000000000
+      internalID: 1700816749081816128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_088
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 285
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 836049f3e31ef5100800000000000000
+      internalID: 99045374296327736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_089
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 285
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dda42ba1a325e110800000000000000
+      internalID: 1289476045579529689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_090
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 285
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc1f397c7aa482ad0800000000000000
+      internalID: -2726847489904479795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_091
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 190
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55ad9d1caab39f110800000000000000
+      internalID: 1295131972428487253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_092
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 190
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc39f9d361f46f1d0800000000000000
+      internalID: -3317377118570048565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_093
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 190
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d12a8b3294fc5e590800000000000000
+      internalID: -7645476879352684003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_094
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 190
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98837426c6b3c8860800000000000000
+      internalID: 7533461613375338633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_095
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 190
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e482714dbaee18ba0800000000000000
+      internalID: -6088322799463094194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_096
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 190
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78e57cc1aeedaa6d0800000000000000
+      internalID: -2978323106465620345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_097
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 190
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c852062ff3960c80800000000000000
+      internalID: -8356829334475745080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_098
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 95
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83e10153830315710800000000000000
+      internalID: 1680177153952456248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_099
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 95
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d51298e6be028730800000000000000
+      internalID: 3999775597807146455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_100
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 95
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1345673064764def0800000000000000
+      internalID: -84328942609738703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_101
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 95
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36551bf6405d93c10800000000000000
+      internalID: 2033890921764967779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_102
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 95
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d5fabbd29d3c10e0800000000000000
+      internalID: -2297894008904813102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_103
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 95
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a934c1ffad68f0360800000000000000
+      internalID: 7138072209546560410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_104
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 95
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b98300919e313a20800000000000000
+      internalID: 3040280018359126455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_105
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1472a36dfa4406fe0800000000000000
+      internalID: -1197881978876451007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_106
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 0
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc9b4acf24df2f3c0800000000000000
+      internalID: -4327117827801302580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Counter_107
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 0
+        width: 275
+        height: 95
+      alignment: 9
+      pivot: {x: 0.10545, y: 0.55789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41b07f072345ebc00800000000000000
+      internalID: 918263949650496276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Boss_Counter_000: -3613780179849346676
+      Boss_Counter_001: 122025355571394900
+      Boss_Counter_002: 4933335688806395194
+      Boss_Counter_003: -8245916102020015936
+      Boss_Counter_004: -6370730098602174680
+      Boss_Counter_005: -8200403371181045276
+      Boss_Counter_006: 333917712255593702
+      Boss_Counter_007: -4658563705398416433
+      Boss_Counter_008: 8040685121734420948
+      Boss_Counter_009: -4793518972668482499
+      Boss_Counter_010: -7762401715296303679
+      Boss_Counter_011: 4401813177192400721
+      Boss_Counter_012: -4930588037278769013
+      Boss_Counter_013: -3834055528203452770
+      Boss_Counter_014: -4556507149728354289
+      Boss_Counter_015: 5622670202961532754
+      Boss_Counter_016: 8759684321895327203
+      Boss_Counter_017: -2175692716768759594
+      Boss_Counter_018: -3742084914651980526
+      Boss_Counter_019: -6884212904459388086
+      Boss_Counter_020: 1501162913562781338
+      Boss_Counter_021: 726786828771161417
+      Boss_Counter_022: 8404060527328065753
+      Boss_Counter_023: 8801861028203665396
+      Boss_Counter_024: 4391418592168375721
+      Boss_Counter_025: -176855675779844980
+      Boss_Counter_026: -4736197379001522172
+      Boss_Counter_027: -7054808413639065596
+      Boss_Counter_028: 3893104344873903568
+      Boss_Counter_029: -3726501428071377465
+      Boss_Counter_030: -5959193341685197092
+      Boss_Counter_031: 6006317843623321469
+      Boss_Counter_032: 4169803199288349170
+      Boss_Counter_033: -3323055476417977561
+      Boss_Counter_034: -2075819464024842705
+      Boss_Counter_035: 7441521285708218746
+      Boss_Counter_036: -4596556299685841251
+      Boss_Counter_037: -6016817819171684362
+      Boss_Counter_038: 850465626005980125
+      Boss_Counter_039: 6213812893643081186
+      Boss_Counter_040: -4363136929922791366
+      Boss_Counter_041: 2806723247353901731
+      Boss_Counter_042: -2933196424742740421
+      Boss_Counter_043: 3740469706098216382
+      Boss_Counter_044: 7930808861151187525
+      Boss_Counter_045: -2079609076961628111
+      Boss_Counter_046: -7839178558839943602
+      Boss_Counter_047: 5123623567756114713
+      Boss_Counter_048: 7699050254474134221
+      Boss_Counter_049: -7912813794279755732
+      Boss_Counter_050: -7695981158895600738
+      Boss_Counter_051: 8449086338274253721
+      Boss_Counter_052: 1153130448523821028
+      Boss_Counter_053: 882199522586788851
+      Boss_Counter_054: 1016346587002974371
+      Boss_Counter_055: 180219106030342369
+      Boss_Counter_056: 283620356488494663
+      Boss_Counter_057: 790892481164680990
+      Boss_Counter_058: 249981255530530781
+      Boss_Counter_059: -3272143644165588857
+      Boss_Counter_060: -6767231079017358729
+      Boss_Counter_061: -5761810047627833645
+      Boss_Counter_062: -5871411719477087626
+      Boss_Counter_063: -378209634706787142
+      Boss_Counter_064: -8798792197411483582
+      Boss_Counter_065: 1321349962970348894
+      Boss_Counter_066: 394911340567630370
+      Boss_Counter_067: -2155464364098648524
+      Boss_Counter_068: 8313022523272362909
+      Boss_Counter_069: 2957650732585435167
+      Boss_Counter_070: 8869660176263298895
+      Boss_Counter_071: 3581278305464782538
+      Boss_Counter_072: -1214325176913815848
+      Boss_Counter_073: 8104847744757881343
+      Boss_Counter_074: -8055016941939146254
+      Boss_Counter_075: 4562579692932529442
+      Boss_Counter_076: 1448597962005138272
+      Boss_Counter_077: 8062849741772512764
+      Boss_Counter_078: 2747370533739628569
+      Boss_Counter_079: -2350900143332573894
+      Boss_Counter_080: -4399137662608797138
+      Boss_Counter_081: -2560818407581447108
+      Boss_Counter_082: -269690961699818010
+      Boss_Counter_083: 3195965253349605249
+      Boss_Counter_084: 6913424069110945198
+      Boss_Counter_085: -1188303792881930960
+      Boss_Counter_086: 7636017202838587294
+      Boss_Counter_087: 1700816749081816128
+      Boss_Counter_088: 99045374296327736
+      Boss_Counter_089: 1289476045579529689
+      Boss_Counter_090: -2726847489904479795
+      Boss_Counter_091: 1295131972428487253
+      Boss_Counter_092: -3317377118570048565
+      Boss_Counter_093: -7645476879352684003
+      Boss_Counter_094: 7533461613375338633
+      Boss_Counter_095: -6088322799463094194
+      Boss_Counter_096: -2978323106465620345
+      Boss_Counter_097: -8356829334475745080
+      Boss_Counter_098: 1680177153952456248
+      Boss_Counter_099: 3999775597807146455
+      Boss_Counter_100: -84328942609738703
+      Boss_Counter_101: 2033890921764967779
+      Boss_Counter_102: -2297894008904813102
+      Boss_Counter_103: 7138072209546560410
+      Boss_Counter_104: 3040280018359126455
+      Boss_Counter_105: -1197881978876451007
+      Boss_Counter_106: -4327117827801302580
+      Boss_Counter_107: 918263949650496276
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

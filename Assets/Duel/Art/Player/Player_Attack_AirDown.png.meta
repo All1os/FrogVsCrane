@@ -1,0 +1,577 @@
+fileFormatVersion: 2
+guid: 23718ddcb6e094a0585ce69c52cefece
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Player_Attack_AirDown_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 309
+        width: 89
+        height: 103
+      alignment: 9
+      pivot: {x: 0.48315, y: 0.80583}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8975cb3faaa7cedb0800000000000000
+      internalID: -4761295831385221224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_AirDown_001
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 309
+        width: 89
+        height: 103
+      alignment: 9
+      pivot: {x: 0.48315, y: 0.80583}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05660ffc6543429f0800000000000000
+      internalID: -494212511643441584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_AirDown_002
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 309
+        width: 89
+        height: 103
+      alignment: 9
+      pivot: {x: 0.48315, y: 0.80583}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 487c08dc9786ffed0800000000000000
+      internalID: -2378067205880232060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_AirDown_003
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 309
+        width: 89
+        height: 103
+      alignment: 9
+      pivot: {x: 0.48315, y: 0.80583}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc151c07b16e2ed00800000000000000
+      internalID: 1000615072759894479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_AirDown_004
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 309
+        width: 89
+        height: 103
+      alignment: 9
+      pivot: {x: 0.48315, y: 0.80583}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7ed387faa0bbde20800000000000000
+      internalID: 3376486593987862140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_AirDown_005
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 206
+        width: 89
+        height: 103
+      alignment: 9
+      pivot: {x: 0.48315, y: 0.80583}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 448016e5a1f174750800000000000000
+      internalID: 6289029602759215172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_AirDown_006
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 206
+        width: 89
+        height: 103
+      alignment: 9
+      pivot: {x: 0.48315, y: 0.80583}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a42ffad463d113ff0800000000000000
+      internalID: -58233201110289846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_AirDown_007
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 206
+        width: 89
+        height: 103
+      alignment: 9
+      pivot: {x: 0.48315, y: 0.80583}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c967483ce013a9c0800000000000000
+      internalID: -3917268644139669055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_AirDown_008
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 206
+        width: 89
+        height: 103
+      alignment: 9
+      pivot: {x: 0.48315, y: 0.80583}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fefc8566929c9add0800000000000000
+      internalID: -2474225340615438353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_AirDown_009
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 206
+        width: 89
+        height: 103
+      alignment: 9
+      pivot: {x: 0.48315, y: 0.80583}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a1b6a5d038c29e50800000000000000
+      internalID: 6814729298233438632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_AirDown_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 103
+        width: 89
+        height: 103
+      alignment: 9
+      pivot: {x: 0.48315, y: 0.80583}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e548f1faa96d4f960800000000000000
+      internalID: 7634963228151219294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_AirDown_011
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 103
+        width: 89
+        height: 103
+      alignment: 9
+      pivot: {x: 0.48315, y: 0.80583}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d3c4acb8ea39ea40800000000000000
+      internalID: 5397910399651988440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_AirDown_012
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 103
+        width: 89
+        height: 103
+      alignment: 9
+      pivot: {x: 0.48315, y: 0.80583}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77e02a7832527ea80800000000000000
+      internalID: -8437734542325707145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_AirDown_013
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 103
+        width: 89
+        height: 103
+      alignment: 9
+      pivot: {x: 0.48315, y: 0.80583}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 096cc2979aaaa92b0800000000000000
+      internalID: -5576957543685765488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_AirDown_014
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 103
+        width: 89
+        height: 103
+      alignment: 9
+      pivot: {x: 0.48315, y: 0.80583}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5770f64e2efa65ed0800000000000000
+      internalID: -2425557960262482059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_AirDown_015
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 89
+        height: 103
+      alignment: 9
+      pivot: {x: 0.48315, y: 0.80583}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 871a675a320068f00800000000000000
+      internalID: 1118581710548017528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_AirDown_016
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 0
+        width: 89
+        height: 103
+      alignment: 9
+      pivot: {x: 0.48315, y: 0.80583}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af847a42296aae920800000000000000
+      internalID: 3020409646715717882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_AirDown_017
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 0
+        width: 89
+        height: 103
+      alignment: 9
+      pivot: {x: 0.48315, y: 0.80583}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a30876bfaa8eb550800000000000000
+      internalID: 6178528226084127648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_AirDown_018
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 0
+        width: 89
+        height: 103
+      alignment: 9
+      pivot: {x: 0.48315, y: 0.80583}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fe1a0542d7bc6920800000000000000
+      internalID: 2984962766769102578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Attack_AirDown_019
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 0
+        width: 89
+        height: 103
+      alignment: 9
+      pivot: {x: 0.48315, y: 0.80583}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4f7e996c081c00e0800000000000000
+      internalID: -2302438867902496946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Player_Attack_AirDown_000: -4761295831385221224
+      Player_Attack_AirDown_001: -494212511643441584
+      Player_Attack_AirDown_002: -2378067205880232060
+      Player_Attack_AirDown_003: 1000615072759894479
+      Player_Attack_AirDown_004: 3376486593987862140
+      Player_Attack_AirDown_005: 6289029602759215172
+      Player_Attack_AirDown_006: -58233201110289846
+      Player_Attack_AirDown_007: -3917268644139669055
+      Player_Attack_AirDown_008: -2474225340615438353
+      Player_Attack_AirDown_009: 6814729298233438632
+      Player_Attack_AirDown_010: 7634963228151219294
+      Player_Attack_AirDown_011: 5397910399651988440
+      Player_Attack_AirDown_012: -8437734542325707145
+      Player_Attack_AirDown_013: -5576957543685765488
+      Player_Attack_AirDown_014: -2425557960262482059
+      Player_Attack_AirDown_015: 1118581710548017528
+      Player_Attack_AirDown_016: 3020409646715717882
+      Player_Attack_AirDown_017: 6178528226084127648
+      Player_Attack_AirDown_018: 2984962766769102578
+      Player_Attack_AirDown_019: -2302438867902496946
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

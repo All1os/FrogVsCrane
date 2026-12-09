@@ -1,0 +1,2555 @@
+fileFormatVersion: 2
+guid: 94f09a2d438594afa9de583fae08c81c
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Boss_Dash_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1455
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b3b6ebf7ac435e30800000000000000
+      internalID: 4491017537787966385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_001
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 1455
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d3060ae22bd4eda0800000000000000
+      internalID: -5916363067456355376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_002
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 1455
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02b5145eab23f6760800000000000000
+      internalID: 7453231686613031712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_003
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 1455
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e29aa2b899030de0800000000000000
+      internalID: -1368239310353296666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_004
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1455
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5044ca103280e4a0800000000000000
+      internalID: -6566105113587072931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_005
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 1455
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c0fa6a8e75e2d170800000000000000
+      internalID: 8201870203045998789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_006
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 1455
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a488b7b795820bac0800000000000000
+      internalID: -3841526117358139318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1358
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b6d17c16080ae7b0800000000000000
+      internalID: -5194330397878397258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_008
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 1358
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45f740f08385867c0800000000000000
+      internalID: -4077912464790618284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_009
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 1358
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08980bf431524da00800000000000000
+      internalID: 780289400313514368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_010
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 1358
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d2125e27df516280800000000000000
+      internalID: -9051848398238248240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_011
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1358
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8ed9ee4946b69810800000000000000
+      internalID: 1771803929389686410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_012
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 1358
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b44dc3c5cbae766c0800000000000000
+      internalID: -4150090436876381109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_013
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 1358
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bac0d9da2011f860800000000000000
+      internalID: 7561843025560783538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_014
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1261
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3a26c73aef388030800000000000000
+      internalID: 3497115385843821115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_015
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 1261
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26eb96ea60b6c38a0800000000000000
+      internalID: -6324062100294877598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_016
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 1261
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f09068d213f3a8680800000000000000
+      internalID: -8752113445391431409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_017
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 1261
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28e7b4302bae8e450800000000000000
+      internalID: 6118398144063176322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_018
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1261
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29ad6ad6b84d7afe0800000000000000
+      internalID: -1177739082228901230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_019
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 1261
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf8ec17e138bae280800000000000000
+      internalID: -9013189179758286596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_020
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 1261
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d841c16a25226540800000000000000
+      internalID: 4999599400293583056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_021
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1164
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 202fbc4a8807ede80800000000000000
+      internalID: -8151954543311326718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_022
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 1164
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36ad5cabbc4affe60800000000000000
+      internalID: 7998292658152135267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_023
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 1164
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26ee4147f6627a3b0800000000000000
+      internalID: -5501386159679017374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_024
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 1164
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c673f0e6af6726520800000000000000
+      internalID: 2693846345081370476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_025
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1164
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86d55299e7a9d4e80800000000000000
+      internalID: -8192722278591144600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_026
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 1164
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20ce690f2ea540490800000000000000
+      internalID: -7780994325443843070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_027
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 1164
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b24a1a1dcb30fdd0800000000000000
+      internalID: -2454396044824657232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_028
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1067
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f03dbfbabc77b1050800000000000000
+      internalID: 5772339064052896527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_029
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 1067
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 379e1976b4f6db8b0800000000000000
+      internalID: -5134825630481651341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_030
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 1067
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d10baa504903fa480800000000000000
+      internalID: -8885830127470333923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_031
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 1067
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 819aa131818a83ac0800000000000000
+      internalID: -3875162657999116008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_032
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1067
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8b271b5409a9e490800000000000000
+      internalID: -7716450650349425781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_033
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 1067
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c515f9412b00310c0800000000000000
+      internalID: -4606337229019721380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_034
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 1067
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 743a15d5b05f192a0800000000000000
+      internalID: -6732330538783104185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_035
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 970
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f87d740ded7c0c060800000000000000
+      internalID: 6971791982960564111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_036
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 970
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 171fabf55585b2140800000000000000
+      internalID: 4695944160165425521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_037
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 970
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31744faa60cd05720800000000000000
+      internalID: 2833006086812092179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_038
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 970
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a5cdf7968116bd40800000000000000
+      internalID: 5599682456455071143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_039
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 970
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb3fe5e8706fd1dd0800000000000000
+      internalID: -2513582504689077317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_040
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 970
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e77824ce321a7a5a0800000000000000
+      internalID: -6510057560681052290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_041
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 970
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fe2c7480855ef820800000000000000
+      internalID: 2953892416068529911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_042
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 873
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41a41c535a1814360800000000000000
+      internalID: 7152140229812505108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_043
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 873
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cc37fbf4868dcb20800000000000000
+      internalID: 3156326819577674953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_044
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 873
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62f746f658a41ee70800000000000000
+      internalID: 9142670655498780454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_045
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 873
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 150978e75ed87f9d0800000000000000
+      internalID: -2740565831421816751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_046
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 873
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a706500869246c190800000000000000
+      internalID: -7942587678660927366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_047
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 873
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e48a44956e442d70800000000000000
+      internalID: 9017418552089150688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_048
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 873
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4433805f9af89ac50800000000000000
+      internalID: 6677025882676671300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_049
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 776
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 596934318cb060920800000000000000
+      internalID: 2956063159359870613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_050
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 776
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a6d574ae6b421ce0800000000000000
+      internalID: -1436002392600095070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_051
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 776
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eb4e998bf058c870800000000000000
+      internalID: 8703295321169349607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_052
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 776
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fcd5c6ca80d0d4d0800000000000000
+      internalID: -3111758048054092559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_053
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 776
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d308064f8852eca0800000000000000
+      internalID: -5989127182070840360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_054
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 776
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d6ab4deb625ac6d0800000000000000
+      internalID: -2969470380801284391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_055
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 776
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e055696c5779daa40800000000000000
+      internalID: 5381123661876319502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_056
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 679
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e7973f98469b4d10800000000000000
+      internalID: 2110946089006241763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_057
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 679
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9354d74f7763cba80800000000000000
+      internalID: -8449818912023034567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_058
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 679
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1110fe59043250270800000000000000
+      internalID: 8216011855507685649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_059
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 679
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 774e152510deede40800000000000000
+      internalID: 5683240369719993463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_060
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 679
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25b9ae92e65631da0800000000000000
+      internalID: -5975320756766467246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_061
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 679
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d735f169715f7440800000000000000
+      internalID: 4935753298397706199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_062
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 679
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8762d88d85907cef0800000000000000
+      internalID: -88091390515534216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_063
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 582
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c658df3cc1d0d680800000000000000
+      internalID: -8732249002296715580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_064
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 582
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bd29393b9eee7b50800000000000000
+      internalID: 6592969254964374964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_065
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 582
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eba865f73bf73900800000000000000
+      internalID: 664275687819488225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_066
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 582
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20ec00fa9ecbe2640800000000000000
+      internalID: 5057187143433113090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_067
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 582
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e518605444e1072b0800000000000000
+      internalID: -5588933859002121890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_068
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 582
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c9051083b6400300800000000000000
+      internalID: 216250518875736518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_069
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 582
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fae7c03f697fb9c0800000000000000
+      internalID: -3909272433067562249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_070
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 485
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 877066e5b30efcfe0800000000000000
+      internalID: -1166467232874231944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_071
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 485
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d506b225c69978620800000000000000
+      internalID: 2776356385811292253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_072
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 485
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ccdc7b5507bed2f0800000000000000
+      internalID: -946117638063596350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_073
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 485
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a77fd91732606540800000000000000
+      internalID: 4999103575178049445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_074
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 485
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e71daf54c08c9b50800000000000000
+      internalID: 6601292734725429219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_075
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 485
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f2944cb1d913ac30800000000000000
+      internalID: 4369364452076983033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_076
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 485
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78468149af095c060800000000000000
+      internalID: 6973139003953931399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_077
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 388
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4249a460ee2b23cc0800000000000000
+      internalID: -3732724405759208412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_078
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 388
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e5b00150ddf13740800000000000000
+      internalID: 5130160521705731555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_079
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 388
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b1f49cbfefb37da0800000000000000
+      internalID: -5948199646444326474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_080
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 388
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2736f14062210fb0800000000000000
+      internalID: -4683424340669745365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_081
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 388
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63418f51089c766f0800000000000000
+      internalID: -691362465816505290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_082
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 388
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24b66a1bc91cd5d80800000000000000
+      internalID: -8260233262788089022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_083
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 388
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d93940aecedaa6b0800000000000000
+      internalID: -5284166233732073004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_084
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 291
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfc4f31fc9ae445b0800000000000000
+      internalID: -5384921294645015300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_085
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 291
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 173b99d394dc13a80800000000000000
+      internalID: -8488778108166884495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_086
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 291
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70f4297387deb7140800000000000000
+      internalID: 4718626135184920327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_087
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 291
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6cf722f4fc375b60800000000000000
+      internalID: 7734717907764509807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_088
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 291
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a48b18174f255160800000000000000
+      internalID: 7013563977093055657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_089
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 291
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2605ebb387b71e90800000000000000
+      internalID: -7054968514831645139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_090
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 291
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8de07285060b0f670800000000000000
+      internalID: 8570544018728357592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_091
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 194
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9798f58eab8addd10800000000000000
+      internalID: 2152061717668923769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_092
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 194
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b07f810b6771491d0800000000000000
+      internalID: -3345022824701430005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_093
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 194
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78ce527cdf733a820800000000000000
+      internalID: 2928245745828359303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_094
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 194
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ba6cca8a08348800800000000000000
+      internalID: 613677067158710968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_095
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 194
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f611991379386c250800000000000000
+      internalID: 5964599441894216047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_096
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 194
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71cad5dca9de96010800000000000000
+      internalID: 1182737626287680535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_097
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 194
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae6ce202a699df530800000000000000
+      internalID: 3890434334203496170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_098
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 97
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baf61cf34dc771680800000000000000
+      internalID: -8784415297118310485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_099
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 97
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e2aa003db856d400800000000000000
+      internalID: 348563590745858793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_100
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 97
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8334911fc63462650800000000000000
+      internalID: 6207723271557301048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_101
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 97
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 480a79ee4ac0834a0800000000000000
+      internalID: -6613522150276489084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_102
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 97
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b8ed1d7e592eb350800000000000000
+      internalID: 6034306036525820081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_103
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 97
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85ea6321a021fb520800000000000000
+      internalID: 2719912534419615320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_104
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 97
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adccbcb72fef06f60800000000000000
+      internalID: 8025694853386718426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Dash_105
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 216
+        height: 97
+      alignment: 9
+      pivot: {x: 0.375, y: 0.56701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36d7d6567239c93b0800000000000000
+      internalID: -5504362847138906781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Boss_Dash_000: 4491017537787966385
+      Boss_Dash_001: -5916363067456355376
+      Boss_Dash_002: 7453231686613031712
+      Boss_Dash_003: -1368239310353296666
+      Boss_Dash_004: -6566105113587072931
+      Boss_Dash_005: 8201870203045998789
+      Boss_Dash_006: -3841526117358139318
+      Boss_Dash_007: -5194330397878397258
+      Boss_Dash_008: -4077912464790618284
+      Boss_Dash_009: 780289400313514368
+      Boss_Dash_010: -9051848398238248240
+      Boss_Dash_011: 1771803929389686410
+      Boss_Dash_012: -4150090436876381109
+      Boss_Dash_013: 7561843025560783538
+      Boss_Dash_014: 3497115385843821115
+      Boss_Dash_015: -6324062100294877598
+      Boss_Dash_016: -8752113445391431409
+      Boss_Dash_017: 6118398144063176322
+      Boss_Dash_018: -1177739082228901230
+      Boss_Dash_019: -9013189179758286596
+      Boss_Dash_020: 4999599400293583056
+      Boss_Dash_021: -8151954543311326718
+      Boss_Dash_022: 7998292658152135267
+      Boss_Dash_023: -5501386159679017374
+      Boss_Dash_024: 2693846345081370476
+      Boss_Dash_025: -8192722278591144600
+      Boss_Dash_026: -7780994325443843070
+      Boss_Dash_027: -2454396044824657232
+      Boss_Dash_028: 5772339064052896527
+      Boss_Dash_029: -5134825630481651341
+      Boss_Dash_030: -8885830127470333923
+      Boss_Dash_031: -3875162657999116008
+      Boss_Dash_032: -7716450650349425781
+      Boss_Dash_033: -4606337229019721380
+      Boss_Dash_034: -6732330538783104185
+      Boss_Dash_035: 6971791982960564111
+      Boss_Dash_036: 4695944160165425521
+      Boss_Dash_037: 2833006086812092179
+      Boss_Dash_038: 5599682456455071143
+      Boss_Dash_039: -2513582504689077317
+      Boss_Dash_040: -6510057560681052290
+      Boss_Dash_041: 2953892416068529911
+      Boss_Dash_042: 7152140229812505108
+      Boss_Dash_043: 3156326819577674953
+      Boss_Dash_044: 9142670655498780454
+      Boss_Dash_045: -2740565831421816751
+      Boss_Dash_046: -7942587678660927366
+      Boss_Dash_047: 9017418552089150688
+      Boss_Dash_048: 6677025882676671300
+      Boss_Dash_049: 2956063159359870613
+      Boss_Dash_050: -1436002392600095070
+      Boss_Dash_051: 8703295321169349607
+      Boss_Dash_052: -3111758048054092559
+      Boss_Dash_053: -5989127182070840360
+      Boss_Dash_054: -2969470380801284391
+      Boss_Dash_055: 5381123661876319502
+      Boss_Dash_056: 2110946089006241763
+      Boss_Dash_057: -8449818912023034567
+      Boss_Dash_058: 8216011855507685649
+      Boss_Dash_059: 5683240369719993463
+      Boss_Dash_060: -5975320756766467246
+      Boss_Dash_061: 4935753298397706199
+      Boss_Dash_062: -88091390515534216
+      Boss_Dash_063: -8732249002296715580
+      Boss_Dash_064: 6592969254964374964
+      Boss_Dash_065: 664275687819488225
+      Boss_Dash_066: 5057187143433113090
+      Boss_Dash_067: -5588933859002121890
+      Boss_Dash_068: 216250518875736518
+      Boss_Dash_069: -3909272433067562249
+      Boss_Dash_070: -1166467232874231944
+      Boss_Dash_071: 2776356385811292253
+      Boss_Dash_072: -946117638063596350
+      Boss_Dash_073: 4999103575178049445
+      Boss_Dash_074: 6601292734725429219
+      Boss_Dash_075: 4369364452076983033
+      Boss_Dash_076: 6973139003953931399
+      Boss_Dash_077: -3732724405759208412
+      Boss_Dash_078: 5130160521705731555
+      Boss_Dash_079: -5948199646444326474
+      Boss_Dash_080: -4683424340669745365
+      Boss_Dash_081: -691362465816505290
+      Boss_Dash_082: -8260233262788089022
+      Boss_Dash_083: -5284166233732073004
+      Boss_Dash_084: -5384921294645015300
+      Boss_Dash_085: -8488778108166884495
+      Boss_Dash_086: 4718626135184920327
+      Boss_Dash_087: 7734717907764509807
+      Boss_Dash_088: 7013563977093055657
+      Boss_Dash_089: -7054968514831645139
+      Boss_Dash_090: 8570544018728357592
+      Boss_Dash_091: 2152061717668923769
+      Boss_Dash_092: -3345022824701430005
+      Boss_Dash_093: 2928245745828359303
+      Boss_Dash_094: 613677067158710968
+      Boss_Dash_095: 5964599441894216047
+      Boss_Dash_096: 1182737626287680535
+      Boss_Dash_097: 3890434334203496170
+      Boss_Dash_098: -8784415297118310485
+      Boss_Dash_099: 348563590745858793
+      Boss_Dash_100: 6207723271557301048
+      Boss_Dash_101: -6613522150276489084
+      Boss_Dash_102: 6034306036525820081
+      Boss_Dash_103: 2719912534419615320
+      Boss_Dash_104: 8025694853386718426
+      Boss_Dash_105: -5504362847138906781
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
