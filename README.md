@@ -28,6 +28,24 @@ Credits are in [CREDITS.md](CREDITS.md).
 2. Open `Assets/Duel/Scenes/Arena.unity` and press **Play**.
 3. A short tutorial runs first. **Tab**, **Esc** or **SKIP** goes straight to the fight.
 
+Or play the Mac / Windows build from [Releases](https://github.com/All1os/FrogVsCrane/releases).
+
+## Shortcuts for reviewing
+
+These work in the editor and in the builds, so any part of the fight can be checked without playing it through.
+
+| Key | Effect |
+| --- | --- |
+| Tab / Esc | Skip the tutorial |
+| Space / Enter / Esc | Skip the intro cutscene |
+| 1 / 2 / 3 | Jump to boss phase 1, 2 or 3 |
+| F9 | Kill the crane: death animation and ending |
+| R | Restart the fight (gamepad: Start) |
+| I | Restart with the intro (gamepad: Select) |
+| T | Restart the tutorial |
+| H | Show hitboxes and hurtboxes |
+| P | Easy parry on/off (wider window) |
+
 ## Controls
 
 | Action | Keys |
@@ -56,17 +74,6 @@ sword, or parry it to send it back twice as fast.
 Hits and parries fill the magic bar. When it is full, F stops time for the crane and
 the frog cuts through it for heavy damage. Attacking a parry-stunned crane with a full bar does the same
 instead of the normal finisher.
-
-### Test keys
-
-| Key | Effect |
-| --- | --- |
-| 1 / 2 / 3 | Go to boss phase 1, 2 or 3 |
-| F9 | Skip to the boss death and ending |
-| I | Replay the intro |
-| H | Show hitboxes |
-| P | Easy parry (wider window) |
-| T | Restart the tutorial |
 
 ## Assignment checklist
 
