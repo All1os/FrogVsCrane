@@ -16,9 +16,11 @@ namespace DuelPrep
         AudioSource[] sfxPool;
         int sfxCursor;
         bool musicActive;
+        public bool IsBossMusicActive => musicActive;
         bool endingActive;
-        float musicStartRealtime;
-        float endingStartRealtime;
+        double musicStartDsp;
+        float musicSeconds;
+        float endingSeconds;
 
         // When the output device or sample rate changes (headphones, AirPods, a monitor taking over audio),
         // Unity rebuilds its audio system and every playing AudioSource stops. One-shot SFX still work, but the
@@ -26,22 +28,28 @@ namespace DuelPrep
         void OnEnable() => AudioSettings.OnAudioConfigurationChanged += OnAudioConfigurationChanged;
         void OnDisable() => AudioSettings.OnAudioConfigurationChanged -= OnAudioConfigurationChanged;
 
+        // Follow the audio clock, not wall time: the game pauses in the background while the player picks another device.
+        void Update()
+        {
+            if (musicActive) musicSeconds = (float)(AudioSettings.dspTime - musicStartDsp);
+            if (endingActive) endingSeconds = (float)(AudioSettings.dspTime - endingStartDsp);
+        }
+
         void OnAudioConfigurationChanged(bool deviceWasChanged)
         {
             if (!Application.isPlaying || musicLayers == null) return;
             double start = AudioSettings.dspTime + 0.05;
             if (musicActive)
             {
-                float elapsed = Time.realtimeSinceStartup - musicStartRealtime;
                 foreach (var src in musicLayers)
-                    ResumeLoopAt(src, elapsed, start);
+                    ResumeLoopAt(src, musicSeconds, start);
+                musicStartDsp = start - musicSeconds;
             }
             if (endingActive)
             {
-                float elapsed = Time.realtimeSinceStartup - endingStartRealtime;
-                ResumeLoopAt(endingMusic, elapsed, start);
-                ResumeLoopAt(endingBrook, elapsed, start);
-                endingStartDsp = start - elapsed; // keeps EndingSeconds continuous for the camera
+                ResumeLoopAt(endingMusic, endingSeconds, start);
+                ResumeLoopAt(endingBrook, endingSeconds, start);
+                endingStartDsp = start - endingSeconds; // keeps EndingSeconds continuous for the camera
             }
             if (rainLoop && rainLoop.clip && !rainLoop.isPlaying)
                 rainLoop.Play();
@@ -118,7 +126,8 @@ namespace DuelPrep
                 musicLayers[i].PlayScheduled(startTime);
             }
             musicActive = true;
-            musicStartRealtime = Time.realtimeSinceStartup + 0.05f;
+            musicStartDsp = startTime;
+            musicSeconds = 0f;
         }
 
         public void StopAllMusic()
@@ -142,7 +151,7 @@ namespace DuelPrep
                 endingMusic.volume = 0.68f;
                 endingEnvelope = 0f;
                 endingStartDsp = AudioSettings.dspTime + 0.1;
-                endingStartRealtime = Time.realtimeSinceStartup + 0.1f;
+                endingSeconds = 0f;
                 endingActive = true;
                 endingBrook.volume = 0f;
                 if (Application.isPlaying)

@@ -59,12 +59,10 @@ namespace DuelPrep
             sparParriedOrClashed = false;
 
             director.audioSys?.StopAllMusic();
-            director.vfx?.ClearAll();
+            director.ResetFightState();
             director.vfx?.SetRainEnabled(true);
             director.vfx?.SetUpwardRain(false);
-            director.ClearProjectilesAndHitboxes();
 
-            director.cutscene = BossFightDirector.CutsceneMode.None;
             if (director.player.sr) director.player.sr.enabled = true;
             if (director.boss.sr) director.boss.sr.enabled = true;
 

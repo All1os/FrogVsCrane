@@ -1132,6 +1132,7 @@ namespace DuelPrep.Editor
             Debug.Log("[VERIFY OK] Finisher becomes Fatal Draw only with a full magic bar");
 
             VerifyBossOrb(dir);
+            VerifyShortcuts(dir);
 
             // Restart restores full HP
             dir.StartFight(playIntro: false);
@@ -1226,6 +1227,41 @@ namespace DuelPrep.Editor
             Debug.Log("[VERIFY OK] Parallax, physics, HUD, music, hurt and dead clips");
 
             Debug.Log($"[VERIFY ALL PASSED] {bossClips} boss moves, player combat, parry, Fatal Draw, phases, cutscenes and reset OK");
+        }
+
+        // Review keys pressed at awkward moments: phase keys in the tutorial, T in a cutscene
+        static void VerifyShortcuts(BossFightDirector dir)
+        {
+            if (!dir.tutorial) dir.tutorial = dir.GetComponent<ArenaTutorial>();
+            if (!dir.tutorial) dir.tutorial = dir.gameObject.AddComponent<ArenaTutorial>();
+            var failures = new System.Collections.Generic.List<string>();
+            dir.EnsureCutsceneActors();
+            var crane = dir.transform.Find("CutsceneBossActor").GetComponent<SpriteRenderer>();
+            var frog = dir.transform.Find("CutscenePlayerActor").GetComponent<SpriteRenderer>();
+
+            for (int phase = 1; phase <= BossFighter.MaxPhases; phase++)
+            {
+                dir.StartFight(playIntro: false);
+                dir.tutorial.BeginTutorial(dir);
+                dir.SwitchToPhase(phase);
+                if (!dir.audioSys.IsBossMusicActive) failures.Add($"no music after key {phase} in the tutorial");
+            }
+
+            dir.StartFight(playIntro: false);
+            dir.TriggerDefeatCutscene();
+            dir.tutorial.BeginTutorial(dir);
+            if (dir.IsFightOver) failures.Add("end screen stays up after T in the ending");
+            if (frog.enabled) failures.Add("second frog stays after T in the ending");
+
+            dir.StartFight(playIntro: true);
+            for (int f = 0; f < 1200 && !crane.enabled; f++) dir.StepSimulation60Hz(default);
+            if (!crane.enabled) failures.Add("intro crane never appeared");
+            dir.tutorial.BeginTutorial(dir);
+            if (crane.enabled) failures.Add("second crane stays after T in the intro");
+
+            dir.StartFight(playIntro: false);
+            if (failures.Count > 0) throw new Exception("VERIFY FAIL: " + string.Join("; ", failures));
+            Debug.Log("[VERIFY OK] Phase keys start the music from the tutorial; T leaves nothing behind from a cutscene");
         }
 
         static void VerifyBossOrb(BossFightDirector dir)

@@ -138,21 +138,7 @@ namespace DuelPrep
         public void StartFight(bool playIntro)
         {
             if (tutorial && tutorial.IsActive) tutorial.CancelSilent();
-            EnsureCutsceneActors();
-            ClearProjectilesAndHitboxes();
-            vfx?.ClearAll();
-            if (particles) particles.ClearAll();
-            hitstopFrames = 0;
-            bossOrbTimer = BossOrbIntervalTicks;
-            fightOver = false;
-            victory = false;
-            csTick = 0;
-            cutsceneTitleSprite = null;
-            cutsceneTitleAlpha = 0f;
-            cutsceneBossSr.enabled = false;
-            cutsceneBossSr.color = Color.white;
-            cutscenePlayerSr.enabled = false;
-            cutscenePlayerSr.color = Color.white;
+            ResetFightState();
 
             if (playIntro)
             {
@@ -171,6 +157,29 @@ namespace DuelPrep
                 arenaCam.ResetCamera(Vector2.zero);
                 audioSys.StartBossMusic();
             }
+        }
+
+        // Shared by StartFight and the tutorial, so T or R leaves no end screen or cutscene actor behind.
+        public void ResetFightState()
+        {
+            cutscene = CutsceneMode.None;
+            EnsureCutsceneActors();
+            ClearProjectilesAndHitboxes();
+            vfx?.ClearAll();
+            if (particles) particles.ClearAll();
+            hitstopFrames = 0;
+            bossOrbTimer = BossOrbIntervalTicks;
+            fightOver = false;
+            victory = false;
+            csTick = 0;
+            cutsceneTitleSprite = null;
+            cutsceneTitleAlpha = 0f;
+            cutsceneBossSr.enabled = false;
+            cutsceneBossSr.color = Color.white;
+            cutscenePlayerSr.enabled = false;
+            cutscenePlayerSr.color = Color.white;
+            lastAtmospherePhase = 1;
+            parallax?.SetAtmospherePhase(1, instant: true);
         }
 
         void BeginIntroCutscene()
@@ -317,8 +326,9 @@ namespace DuelPrep
         public void SwitchToPhase(int targetPhase)
         {
             targetPhase = Mathf.Clamp(targetPhase, 1, BossFighter.MaxPhases);
-            if (tutorial && tutorial.IsActive) tutorial.CancelSilent();
-            if (cutscene != CutsceneMode.None || fightOver)
+            // The tutorial stops the music, so leaving it needs a real fight start; otherwise phases 2 and 3 play silent.
+            bool fromTutorial = tutorial && tutorial.IsActive;
+            if (fromTutorial || cutscene != CutsceneMode.None || fightOver)
                 StartFight(playIntro: false);
 
             ClearProjectilesAndHitboxes();
